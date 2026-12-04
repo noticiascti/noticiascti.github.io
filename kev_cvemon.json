@@ -31,6 +31,11 @@
   },
   {
     "fecha": "2026-12-04",
+    "cve": "CVE-2026-143152",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq advances to account for the additional FIN, but ..."
+  },
+  {
+    "fecha": "2026-12-04",
     "cve": "CVE-2026-125618",
     "descripcion": "IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input."
   },
@@ -43,10 +48,5 @@
     "fecha": "2026-12-04",
     "cve": "CVE-2026-127067",
     "descripcion": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow storage."
-  },
-  {
-    "fecha": "2026-12-04",
-    "cve": "CVE-2026-143152",
-    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq advances to account for the additional FIN, but ..."
   }
 ]
