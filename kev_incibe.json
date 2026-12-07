@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-91111",
+    "descripcion": "Silverstripe UserForms provides a visual form builder for the Silverstripe CMS. Prior to 7.1.4, a user defined form file upload field can accept a file with an XML-based extension containing script. The file is served inline, causing the script to run in the browser of a CMS user who opens it. This issue is fixed in version 7.1.4. 07/12/2026 07/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-146705",
+    "descripcion": "Tavotsu basesec before 0.2.1 contains a code execution vulnerability that allows attackers to run JavaScript by placing rule files in a scanned project's ./rules directory. Attackers controlling a repository or pull request can add .js, .mjs, or .cjs rule files or auto-discovered config rules paths, which basesec scan dynamically imports with the scanning user's privileges. 07/12/2026 07/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H Gravedad 4.0 8.50 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 7.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-124053",
+    "descripcion": "In Progress WhatsUp Gold versions prior to 26.1.0, a SQL injection vulnerability exists in the web API. An authenticated attacker can read or modify data in the database. 07/12/2026 07/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-124045",
+    "descripcion": "In Progress WhatsUp Gold versions prior to 26.1.0, a stored cross-site scripting (XSS) vulnerability exists in the web console. An authenticated user can store script that executes in the browser sessions of other users. 07/12/2026 07/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.50 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-124047",
+    "descripcion": "In Progress WhatsUp Gold versions prior to 26.1.0, a missing authorization vulnerability exists in a real-time communication component of the web console and can lead to cross-site scripting (XSS). An authenticated user can cause script to execute in the sessions of other users. 07/12/2026 07/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.50 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-146682",
+    "descripcion": "In JetBrains Marketplace before Marketplace ZIP Signer 0.1.45, improper signature verification allowed modified archives to appear signed by the original publisher 07/12/2026 07/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-61727",
+    "descripcion": "xmloxide is a pure Rust reimplementation of libxml2. Prior to 0.4.4, the DTD parser in src/validation/dtd.rs processes content models through the mutually recursive DtdParser::parse_content_particle and DtdParser::parse_content_spec_group functions without a recursion-depth limit. An attacker can provide a small untrusted XML document with deeply nested content-model groups to exhaust the parser's stack and abort the process, causing denial of service in consumers that parse untrusted XML without removing the DOCTYPE. ParseOptions::max_depth limits element nesting but does not limit DTD content-model nesting. This issue is fixed in version 0.4.4. 07/12/2026 07/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-146677",
+    "descripcion": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator 07/12/2026 07/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-146678",
+    "descripcion": "In JetBrains YouTrack before 2026.3.21046, a restricted permanent token allowed creating permanent tokens for more privileged users 07/12/2026 07/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 3.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-146679",
+    "descripcion": "In JetBrains YouTrack before 2026.3.21046, improper session invalidation allowed deleted users to act as the replacement user 07/12/2026 07/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  }
+]
