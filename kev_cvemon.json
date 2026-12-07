@@ -1,52 +1,52 @@
 [
   {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "cve": "CVE-2026-143152",
     "descripcion": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq advances to account for the additional FIN, but ..."
   },
   {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "cve": "CVE-2026-80325",
     "descripcion": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New ..."
   },
   {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "cve": "CVE-2026-80326",
     "descripcion": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
   },
   {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "cve": "CVE-2026-139934",
     "descripcion": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network."
   },
   {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-145650",
+    "descripcion": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the ..."
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2025-32711",
+    "descripcion": "Ai command injection in M365 Copilot allows an unauthorized attacker to disclose information over a network."
+  },
+  {
+    "fecha": "2026-12-07",
     "cve": "CVE-2026-145606",
     "descripcion": "Contrast before 1.26.2 ships guest images with systemd-gpt-auto-generator enabled, which at boot mounts or activates plaintext, unverified swap, home, srv, var, and var/tmp partitions found on the root disk. A malicious host can append such partitions to inject filesystem ..."
   },
   {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-111497",
+    "descripcion": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, ..."
+  },
+  {
+    "fecha": "2026-12-07",
+    "cve": "CVE-2026-145589",
+    "descripcion": "Crawl4AI before 0.9.6 declares a brotli>=1.1.0 dependency that permits, and its Docker image ships, brotli versions affected by CVE-2026-111497, an out-of-bounds write in the Brotli decoder. A malicious web server that Crawl4AI crawls can return a crafted Content-Encoding: br ..."
+  },
+  {
+    "fecha": "2026-12-07",
     "cve": "CVE-2025-55182",
     "descripcion": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code ..."
-  },
-  {
-    "fecha": "2026-12-06",
-    "cve": "CVE-2026-108144",
-    "descripcion": "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windows-based backup server while an Enterprise Manager registration is pending. The Enterprise Manager certificate update service is reachable ..."
-  },
-  {
-    "fecha": "2026-12-06",
-    "cve": "CVE-2026-87904",
-    "descripcion": "A missing authorization check in the SSH file transfer interface of Veeam Backup & Replication allows an authenticated user with the Backup Operator role to make the backup service connect over SSH to an attacker-chosen host using a stored credential and write the retrieved file ..."
-  },
-  {
-    "fecha": "2026-12-06",
-    "cve": "CVE-2026-108145",
-    "descripcion": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to execute arbitrary commands on the backup server with the privileges of the Veeam Backup Service, which is SYSTEM on Windows-based servers. The job management interface of ..."
-  },
-  {
-    "fecha": "2026-12-06",
-    "cve": "CVE-2025-27740",
-    "descripcion": "Weak authentication in Windows Active Directory Certificate Services allows an authorized attacker to elevate privileges over a network."
   }
 ]
