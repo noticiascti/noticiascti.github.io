@@ -1,6 +1,20 @@
 [
   {
     "fecha": "2026-12-09",
+    "cve": "CVE-2026-23871",
+    "vendor": "Meta Platforms",
+    "producto": "WhatsApp",
+    "descripcion": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread."
+  },
+  {
+    "fecha": "2026-12-09",
+    "cve": "CVE-2026-52910",
+    "vendor": "Linux",
+    "producto": "Kernel",
+    "descripcion": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution."
+  },
+  {
+    "fecha": "2026-12-09",
     "cve": "CVE-2026-142748",
     "vendor": "Microsoft",
     "producto": ".NET Framework",
