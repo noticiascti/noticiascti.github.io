@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-95801",
+    "descripcion": "A vulnerability in the Atmos Security Client and Agent for Windows could allow an unauthenticated attacker to abuse authentication logic to cause a denial of service condition when certain preconditions outside of the attacker's control are met. Successful exploitation could result in continuous VPN disconnection and application instability. 08/12/2026 08/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-77625",
+    "descripcion": "auth-fetch-mcp is an MCP server that lets AI assistants fetch content from authenticated web pages. Prior to 3.0.3, the SSRF protection in assertSafeUrl() validated only the initial URL, while the auth_fetch and download_media tools followed HTTP redirects without validating the redirect targets. An attacker who can influence the tool arguments, such as a malicious MCP peer or a prompt-injected agent, can supply a public URL that redirects to a loopback, private, link-local, or cloud metadata address, causing the server to request that address and return the response, even when AUTH_FETCH_ALLOW_PRIVATE is not enabled. This issue is fixed in version 3.0.3. 08/12/2026 08/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 7.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-79765",
+    "descripcion": "Termix is a web-based server management platform with SSH, RDP, and VNC connectivity. From 1.7.0 until 2.5.1, ssh/tunnel/connect matched attacker-controlled endpointHost text against every user's hosts through host-internal-routes.ts and did not call canAccessHost for the matched endpoint. It then called resolveHostById with the matched owner's user ID, so an authenticated attacker with either an authorized stored source host or directly supplied credentials for an SSH server they control, and who knows a victim host name, can decrypt and use that host's working credentials through the S2S tunnel. This issue is fixed in version 2.5.1. 08/12/2026 08/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 9.90 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-81173",
+    "descripcion": "matrix-hookshot is a Matrix bot for connecting to external services like GitHub, GitLab, JIRA, and more. Prior to 7.4.3, when matrix-hookshot is configured with Jira, GitHub, or OpenProject support, a missing check can cause the Hookshot service to crash, resulting in a denial of service. This issue is fixed in version 7.4.3. 08/12/2026 08/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.20 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-59824",
+    "descripcion": "DBeaver is a free universal database tool and SQL client. Prior to 26.1.0, DBeaver's XMLPanelEditor can parse specially crafted XML database content with XML external entities enabled when a user processes the value with the Save compact value (minified) editor setting. An external entity can cause the DBeaver process to read local resources or send unintended requests to services reachable from the user's machine. Exploitation requires user interaction with XML content from an untrusted database source. This issue is fixed in version 26.1.0. 08/12/2026 08/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 3.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-77595",
+    "descripcion": "ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abort the entire single-process server when it handles either deeply nested flat SQL expressions or deeply nested JSON supplied to JSON functions. Flat infix and prefix operator chains can create a left-deep abstract syntax tree whose evaluation or destruction exhausts a worker thread stack, while JSON_VALID, JSON_EXTRACT, and JSON_TYPE can recurse through JSON parsing and value destruction with the same result. The issue is exploitable without authentication in the default open-auth development mode and by any authenticated user when authentication is configured; committed data remains intact after restart, so the impact is availability only. This issue is fixed in version 1.1.3. 08/12/2026 08/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-147702",
+    "descripcion": "When the adaptive junk mail filter was in use, a crafted email with a very long word of punctuation characters could exhaust the stack during classification and crash Thunderbird. A long word in some scripts, such as Thai, could also make classification very slow and leave Thunderbird unresponsive. No user interaction was required beyond receiving the message. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9. 08/12/2026 08/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-147703",
+    "descripcion": "Thunderbird treated a bare carriage return (CR) inside an email header as a line break. A sender could use this to hide a second From header inside another header. Thunderbird displayed that From in the message list and the message header, and used it for message filters, instead of the From that the mail server checked with SPF, DKIM and DMARC. This could make a message appear to come from a sender of the attacker's choosing. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9. 08/12/2026 08/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-147704",
+    "descripcion": "Thunderbird treated e-mail addresses in parts of an S/MIME certificate that name constraints do not cover as belonging to the certificate's owner. The holder of a name-constrained intermediate certificate could use this to make signed messages appear validly signed by an address outside the permitted domain. Thunderbird could also choose the attacker's certificate when encrypting messages to that address. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9. 08/12/2026 08/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-08",
+    "cve": "CVE-2026-147705",
+    "descripcion": "When Thunderbird wrote a message with LF line endings to a local mbox folder, for example during folder compaction, a body line beginning with \"From \" could be stored without escaping. After the folder was later reindexed, the rest of the message was treated as a separate message, with headers and internal message flags chosen by the sender. The sender could use this to make a message look like a feed article, which caused its remote content to load even when remote content was blocked. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9. 08/12/2026 08/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  }
+]
