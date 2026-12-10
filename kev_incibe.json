@@ -1,52 +1,52 @@
 [
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147986",
-    "descripcion": "Information leak in Paint in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: Medium) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-92218",
+    "descripcion": "A flaw was found in the `release-service-utils` component. This vulnerability, known as Server-Side Template Injection, allows an attacker to execute unauthorized code. By manipulating specific input fields, a malicious tenant can inject harmful commands into templates that are processed twice. This bypasses security measures, enabling the attacker to run arbitrary code within the `release-service-utils` system and potentially gain access to sensitive credentials. 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 8.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147988",
-    "descripcion": "Security issue in Desktop in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to bypass system access restrictions via a crafted HTML page. (Chromium security severity: Medium) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-92828",
+    "descripcion": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate. 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147980",
-    "descripcion": "Incorrect authorization in Media in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-92979",
+    "descripcion": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate. 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147982",
-    "descripcion": "Use after free in Browser in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 9.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+    "cve": "CVE-2026-93033",
+    "descripcion": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate. 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147985",
-    "descripcion": "Out of bounds read in Instrumentation in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Low) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-92148",
+    "descripcion": "SkillTree is a micro-learning gamification platform. Prior to 4.6.1, an authenticated user in a deployment using Form authentication, the default mode, can request GET /app/projects/Inception/users/{userId}/token for another user because getInceptionUserToken in UserTokenController.groovy does not require userId to match the caller. TokenServletRequestWrapper supplies the selected identity as skills_proxy_user, and OAuthUtils.groovy loads the target user's full authorities into JWT authentication, including ROLE_SUPER_DUPER_USER for a root administrator. ResourceServerConfig.groovy checks proxyingSystemId against projectId only when the request contains a project identifier; /root/** routes have no project identifier and skip the check. A token for a known or discoverable root-administrator username therefore permits complete system takeover, access to all projects and user data, modification of users and settings, sending email to all users, and granting persistent root privileges. This issue is fixed in version 4.6.1. 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147974",
-    "descripcion": "UI misrepresentation in Browser in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to spoof UI elements via a crafted Chrome extension. (Chromium security severity: Low) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-87061",
+    "descripcion": "A flaw was found in olm-operator-konflux-sample. The `bundle-hack/update_bundle.sh` script lacks mechanisms to stop execution immediately upon encountering an error. This oversight allows critical data processing steps, such as those involving `skopeo` or `jq` commands, to fail silently and proceed with outdated or incomplete information. Consequently, this could lead to data integrity issues within the system. 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 2.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147976",
-    "descripcion": "Uninitialized resource in Internals in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-87062",
+    "descripcion": "A flaw was found in konflux-operator-tasks. GitHub Actions within this component are configured to use mutable tags or branches instead of specific, immutable commit SHAs. This vulnerability could allow a remote attacker to introduce malicious code into the build process if they compromise the referenced mutable tag or branch. Such a compromise could lead to unauthorized code execution or integrity issues within the affected system. 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147977",
-    "descripcion": "Missing authorization in SplitView in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to bypass web origin policy via a crafted HTML page. (Chromium security severity: Low) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-87063",
+    "descripcion": "A flaw was found in konflux-operator-tasks. The Continuous Integration (CI) process installs the `tkn` command-line interface (CLI) from a network download without verifying its integrity through checksums or digital signatures. This vulnerability could allow a compromised distribution channel to substitute a malicious binary, potentially leading to the execution of unauthorized code within the CI environment. 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 2.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147978",
-    "descripcion": "Race condition in Extensions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to bypass system access restrictions via a crafted HTML page. (Chromium security severity: Low) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-87064",
+    "descripcion": "A flaw was found in konflux-operator-tasks. The GitHub workflows used by this component do not explicitly define their required permissions. This oversight means the workflows may inherit default access tokens that grant broader privileges than intended. Such excessive permissions could potentially allow an attacker to gain unauthorized access or perform actions beyond the intended scope, leading to information disclosure or unauthorized modifications. 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 2.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
   },
   {
     "fecha": "2026-12-09",
-    "cve": "CVE-2026-147979",
-    "descripcion": "Improper state validation in Canvas in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: Medium) 09/12/2026 09/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-87065",
+    "descripcion": "A flaw was found in konflux-operator-tasks. Tekton task steps within this component run with root privileges without sufficient security hardening. This lack of defense-in-depth controls, such as restricted capabilities or disabled privilege escalation, could potentially allow an attacker to escalate privileges or perform unauthorized actions if another vulnerability is exploited within the root-run process. 09/12/2026 09/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 2.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
   }
 ]
