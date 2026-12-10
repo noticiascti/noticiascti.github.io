@@ -1,52 +1,52 @@
 [
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-148663",
-    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Speedo Team Members wps-team allows Stored XSS.This issue affects Team Members: from n/a before 4.2.4. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-147584",
+    "descripcion": "A flaw was found in jboss-vfs. An improper path permission validation mechanism in the VirtualFilePermission class allows an attacker to bypass access controls. Because path evaluations check directory segment structures rather than actual path strings, granting access permission to one path inadvertently grants unauthorized access to unrelated restricted paths, leading to unauthorized access to sensitive files. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 5.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-148842",
-    "descripcion": "A flaw was found in the client policy engine of Keycloak, an open-source identity and access management solution. When multiple client policies are configured to apply to the same request, a subsequent policy that changes the authentication flow may incorrectly retain the Level of Assurance (LoA) value from a previous policy. This can allow an attacker with a users password to bypass multi-factor authentication requirements and receive a token that falsely claims a higher level of security was used. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-148647",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in IdeaBox Creations PowerPack Lite for Beaver Builder powerpack-addon-for-beaver-builder allows Stored XSS.This issue affects PowerPack Lite for Beaver Builder: from n/a before 1.3.4. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-148844",
-    "descripcion": "A flaw was found in the refresh token handling logic of keycloak-services, the core component of the Keycloak identity provider. The issue occurs when the system's refresh token reuse detection is bypassed because it only invalidates the client-level session while leaving the main user SSO session active. This allows an attacker with a stolen token to continue accessing the user's account if the victim's browser automatically re-authenticates. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-145513",
+    "descripcion": "Joomla Extension - yootheme.com - Authenticated SQL injection in the Zoo Shortcode content plugin in Zoo < 4.1.69 - The id of the {zoofrontpage} shortcode was passed to a table lookup by key without validation or quoting, allowing users who can create content processed by content plugins to inject SQL into the query. The issue was fixed by quoting key values in table lookups. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.60 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-148848",
-    "descripcion": "A flaw was found in the Keycloak identity and access management server. The Minimum ACR Value setting, which is intended to enforce a specific level of authentication (such as multi-factor authentication) for a client, is not correctly checked when a login completes. If a user without a configured second factor logs in through a flow that skips the multi-factor step, Keycloak incorrectly allows the login to succeed at a lower security level. This could allow an attacker with a user's password to access applications that were intended to be protected by a higher level of security. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-145522",
+    "descripcion": "Joomla Extension - seblod.com - CSRF in saveFieldAjax task in SEBLOD < 6.1.0 - The saveFieldAjax task did not validate the CSRF token, allowing attackers to modify content fields in the name of a logged-in user with edit permissions. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 4.60 Gravedad 4.0 txt MEDIUM Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-147301",
-    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WordLift Srl WordLift wordlift allows Stored XSS.This issue affects WordLift: from n/a before 3.54.19. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-145523",
+    "descripcion": "Joomla Extension - kunena.org - Stored XSS via soundcloud BBCode tag in Kunena < 6.4.19, < 7.1.2 - The soundcloud BBCode tag inserted the tag content into HTML attributes without escaping, allowing users who can post to inject script that is executed in the browser of anyone viewing the topic. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.60 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-147725",
-    "descripcion": "A flaw was found in the TFTP client. The client fails to validate the source network address or Transfer Identifier (TID) of incoming User Datagram Protocol (UDP) packets during an active transfer. An unauthenticated remote attacker can exploit this issue by sending forged packets to the client's active transfer port. Successful exploitation allows the attacker to corrupt transferred file contents or disrupt the transfer session. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 5.90 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-146722",
+    "descripcion": "A flaw was found in rsyslog. A local unprivileged user who can submit system journal entries can inject control characters, such as line feeds, into log tag fields because the imjournal input plugin only sanitizes null bytes. An attacker can exploit this vulnerability to emit fake log entries, leading to log forging in downstream line-oriented log handling systems. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 3.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-148635",
-    "descripcion": "Missing Authorization vulnerability in Webdeclic WPMasterToolKit wpmastertoolkit allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPMasterToolKit: from n/a before 2.26.4. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-147351",
+    "descripcion": "A stack-based buffer overflow and an out-of-bounds read were found in 389-ds-base's phonetic/soundex attribute-matching code. An unauthenticated attacker able to submit an LDAP search request with an approximate-match (\"~=\") filter against an attribute that uses phonetic matching could cause the server to write a small, fixed number of NUL bytes past a stack buffer and to read a limited amount of adjacent static memory. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-148656",
-    "descripcion": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Code Injection.This issue affects Salon booking system: from n/a before 10.31.20. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-141212",
+    "descripcion": "Joomla Extension - joomboost.com - Exposure of credentials in pipe export and templates in JoomGrabber extension 1.0.0-6.1.7 - Export and Save As Template included API keys, passwords and tokens in the generated files. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 5.10 Gravedad 4.0 txt MEDIUM Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-148660",
-    "descripcion": "Missing Authorization vulnerability in 10up Simple Podcasting simple-podcasting allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Simple Podcasting: from n/a before 2.2.0. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-141213",
+    "descripcion": "Joomla Extension - joomunited.com - Arbitrary file read and deletion via file save task in Dropfiles extension 1.0.0-6.5.17 - The file save task accepted the stored file name and path fields from user input without filtering, and the download and delete actions used this value without restricting it to the Dropfiles folder, allowing users with upload permission to read and delete arbitrary files on the server. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 7.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
     "fecha": "2026-12-10",
-    "cve": "CVE-2026-145924",
-    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: xen/pciback: fix config space access validation The validation of config space accesses regarding especially the offset of the access is broken, as the offset should be within the config space page, but it is checked to only be properly aligned. This is XSA-545. 10/12/2026 10/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-141214",
+    "descripcion": "Joomla Extension - joomunited.com - CSRF in administrator write, sync and disconnect tasks in Dropfiles extension 1.0.0-6.5.17 - File upload, copy, version upload, remote URL, category ordering, settings import and the cloud sync and disconnect tasks did not check the form token, making them vulnerable to cross-site request forgery. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 5.30 Gravedad 4.0 txt MEDIUM Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   }
 ]
