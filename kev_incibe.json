@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-140065",
+    "descripcion": "Improper certificate validation in mod_ssl in Apache HTTP Server 2.4.20 through 2.4.71 allows a client holding a certificate issued by a trusted CA to access a location restricted by a lower per-directory SSLVerifyDepth via a certificate chain longer than that depth allows. Users are recommended to upgrade to version 2.4.72, which fixes this issue. 10/12/2026 10/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-141024",
+    "descripcion": "Authentication Bypass Using an Alternate Path or Channel vulnerability in WebFactory Ltd. Advanced Google reCAPTCHA advanced-google-recaptcha allows Authentication Abuse.This issue affects Advanced Google reCAPTCHA: from n/a before 5.43. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-141026",
+    "descripcion": "Authentication Bypass by Spoofing vulnerability in WebFactory Ltd. Advanced Google reCAPTCHA advanced-google-recaptcha allows Identity Spoofing.This issue affects Advanced Google reCAPTCHA: from n/a before 5.43. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-138141",
+    "descripcion": "Incorrect Privilege Assignment vulnerability in WPMU DEV Defender Security defender-security allows Privilege Escalation.This issue affects Defender Security: from n/a before 6.5.0. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-135118",
+    "descripcion": "Incorrect authorization vulnerability in Apache HTTP Server's mod_authnz_ldap with both of \"AuthLDAPCompareDNOnServer ON\" and \"Require ldap-dn\" configured. This issue affects Apache HTTP Server: from 2.4.0 through 2.4.71. 10/12/2026 10/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-136088",
+    "descripcion": "Missing Authorization vulnerability in ThemeGrill User Registration user-registration allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects User Registration: from n/a before 5.3.3. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 7.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-130902",
+    "descripcion": "Race condition enabling link following in htcacheclean in Apache HTTP Server 2.4.71 and earlier on Unix platforms allows a local user with write access to the cache directory to delete files outside the cache directory if the htcacheclean process is run as root. Users are recommended to upgrade to version 2.4.72, which fixes this issue. 10/12/2026 10/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-111189",
+    "descripcion": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild. 10/12/2026 10/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-112831",
+    "descripcion": "Authentication Bypass by Primary Weakness vulnerability in WebFactory Ltd. Login Lockdown login-lockdown allows Authentication Abuse.This issue affects Login Lockdown: from n/a before 2.21. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-111182",
+    "descripcion": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for authorization, potentially bypassing access controls even when the application first verifies a signature over the byte-level contents as in a JWT. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild. 10/12/2026 10/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  }
+]
