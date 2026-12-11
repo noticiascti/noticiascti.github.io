@@ -1,6 +1,36 @@
 [
   {
     "fecha": "2026-12-11",
+    "cve": "CVE-2026-18913",
+    "descripcion": "Software installed and run as a non-privileged user may conduct improper GPU system calls through the kernel module interface. Under misuse of the interface, concurrent destruction of related driver resources can corrupt a shared reference count, leading to a double-free of kernel memory and potential kernel memory corruption. The product contains a concurrent code sequence that requires temporary, exclusive access to a shared resource, but a timing window exists in which the shared resource can be modified by another code sequence operating concurrently. This allows a shared reference count to be decremented incorrectly, resulting in the same memory being released twice and leading to memory corruption. 11/12/2026 11/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-57591",
+    "descripcion": "There is a Command Injection Vulnerability in the ISAPI protocol of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker with valid credentials could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 9.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-57592",
+    "descripcion": "There is an Access Control Vulnerability in some HikCentral Professional versions. An unauthenticated user could exploit this vulnerability to access unauthorized resources, thereby obtaining admin permission. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 9.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-57593",
+    "descripcion": "There is a Command Injection Vulnerability in the backup function of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 9.00 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-57594",
+    "descripcion": "There is a Local Privilege Escalation Vulnerability in some HikCentral Professional versions. An attacker who logs into the server with administrator privileges could obtain SYSTEM privileges through file hijacking. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 6.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-78700",
+    "descripcion": "The eSCL interface in affected Toshiba e-STUDIO multifunction printers does not require authentication when the product is operated with its default settings. An attacker on the same network segment as the device can initiate scan jobs and retrieve scanned data without requiring user authentication, which may result in disclosure of the contents of documents placed on the scanner. Successful exploitation requires the eSCL service to be reachable, authentication for the function to remain disabled, and a document to be available for scanning. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
     "cve": "CVE-2026-150026",
     "descripcion": "Teleport 9.0.0 and later, including 19.0.2 and 18.11.14, reads WebSocket messages without a size limit when a user joins a Kubernetes session. The session stream in lib/kube/proxy/streamproto/proto.go calls ReadMessage() on a gorilla/websocket connection with no read limit set, so each message is buffered whole in memory. An authenticated user who can join a Kubernetes session can send oversized messages and exhaust the memory of the Teleport process that serves Kubernetes access. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Gravedad 4.0 7.10 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
@@ -11,42 +41,12 @@
   },
   {
     "fecha": "2026-12-11",
-    "cve": "CVE-2026-150016",
-    "descripcion": "Teleport 17.2.0 before 19.0.0 buffers git push data without a size limit when auditing git commands sent through its Git proxy. The push command recorder in lib/srv/git/audit.go appends every write of the git-receive-pack stream to an in-memory buffer and only stops once a write ends with a flush-pkt. Writes are arbitrary chunks of the stream, so a client that sends the flush-pkt together with the start of the packfile, or sends a large amount of data before the flush-pkt, makes the recorder keep the whole push in memory. An authenticated user who is allowed to push through the Git proxy can exhaust the memory of the Teleport process. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Gravedad 4.0 7.10 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-150031",
+    "descripcion": "Postiz checks the content of directly uploaded media to make sure it is an image or a video. Media that Postiz downloaded from a URL, such as imported files, was saved through a different path that trusted the name and type the remote server gave and did not look at the content. A registered user could store an HTML or SVG file with script in the media library, served from the Postiz domain, and the script ran in the session of anyone who opened the file's link. This affected installations using local storage, the default of the provided configuration. Self-registration is open unless DISABLE_REGISTRATION is set. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-11",
-    "cve": "CVE-2026-150017",
-    "descripcion": "Teleport 15.0.0 before 19.0.0 does not enforce admin action MFA when GitHub, OIDC and SAML auth connectors are read with their secrets. With admin action MFA enabled, Teleport requires a fresh MFA check for sensitive operations such as reading certificate authority secrets, but the connector read endpoints in lib/auth/auth_with_roles.go return connectors including OIDC and GitHub client secrets and SAML signing keys without one. An attacker who holds an administrator's session or credentials, but not the administrator's MFA device, can read these secrets, for example with tctl get --with-secrets. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N Gravedad 4.0 5.90 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 4.90 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-11",
-    "cve": "CVE-2026-150024",
-    "descripcion": "Teleport 17.5.0 and later, including 19.0.2 and 18.11.14, keeps the hardware key agent's Unix socket and certificate in a fixed directory under the system temporary directory ($TMPDIR/.Teleport-PIV, which is /tmp/.Teleport-PIV when TMPDIR is unset) without checking who owns it. The agent creates the directory with os.MkdirAll, which accepts an existing directory, and writes cert.pem there without symlink protection, and Teleport clients trust the certificate they find in that directory. On a host where users share the temporary directory, a local user who creates the directory first can put their own socket and certificate there and intercept or block the victim's agent requests, or point cert.pem at another file so that the victim's agent overwrites it. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L Gravedad 4.0 2.40 Gravedad 4.0 txt LOW Gravedad 3.1 (CVSS 3.1 Base Score) 4.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-11",
-    "cve": "CVE-2026-150025",
-    "descripcion": "Teleport 15.0.0 and later, including 19.0.2 and 18.11.14, does not bound the size of Teleport Desktop Protocol (TDP) messages that desktop clients send to the Proxy Service. The proxy decodes the legacy TDP messages a client sends (in 19.x, whenever the client does not request the newer TDPB protocol), and decodeRDPResponsePDU allocates a buffer of whatever 32-bit length the client declares. The desktop WebSocket is also read without a read limit. An authenticated user with access to a Windows desktop can make the proxy allocate and buffer arbitrarily large messages and exhaust its memory, affecting every user of that proxy. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Gravedad 4.0 7.10 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-11",
-    "cve": "CVE-2026-149757",
-    "descripcion": "An out-of-bounds read flaw was found in sssd. A local user can send a PAM request containing a zero-length string item to the PAM responder, triggering an unbounded memory scan past the request buffer that can crash the sssd_pam process, resulting in a denial of service. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 5.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-11",
-    "cve": "CVE-2026-149758",
-    "descripcion": "An unbounded memory growth flaw was found in sssd. A local user can trigger permanent allocation of enumeration-context hash-table entries in the sssd_nss responder by repeatedly querying distinct, nonexistent netgroup names, leading to denial of service via memory exhaustion. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 3.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
-  },
-  {
-    "fecha": "2026-12-11",
-    "cve": "CVE-2026-149759",
-    "descripcion": "A flaw was found in the DVI backend of Evince. When decoding packed glyphs from a PK font, attacker-controlled run counts can overflow a signed integer and cause a heap out-of-bounds write. Opening a crafted DVI document with a crafted PK font available on the font search path can lead to a crash or arbitrary code execution. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.00 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
-  },
-  {
-    "fecha": "2026-12-11",
-    "cve": "CVE-2026-142466",
-    "descripcion": "When S2OPC runs as a Discovery Server, RegisterServer2 is accepted on SecurityPolicy None channels, and the ServerUri is not checked against the caller's certificate. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L Gravedad 4.0 6.90 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-150032",
+    "descripcion": "Postiz can import media from connected third-party services into the media library. The service answers with the addresses of the files, and Postiz downloaded each one without checking that it pointed to a public address. A registered user who connected a service they controlled could return addresses on the internal network, such as a cloud metadata service, and Postiz requested them from the server and stored the responses in the media library. The import needs an account, and self-registration is open unless DISABLE_REGISTRATION is set. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   }
 ]
