@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-147819",
+    "descripcion": "Zerogic SMS Forwarder for Android prior to 10.09.24 contains a missing authentication vulnerability in the PC Sync feature that allows adjacent-network attackers and co-located Android applications to read and send SMS messages without authorization. When PC Sync is enabled, the app runs an HTTP server bound to all interfaces, typically on TCP port 8888, whose /getData endpoint dispatches caller-supplied commands without any authentication, allowing attackers to enumerate SMS conversations, retrieve message bodies including one-time passcodes, and send arbitrary SMS messages through the victim's SIM using the app's SMS permissions. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N Gravedad 4.0 7.60 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 8.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-149920",
+    "descripcion": "If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately. If you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API. Preconditions: * The GraphQL API is reachable, and the public schema is enabled with read access to at least one section. * Dev Mode is disabled, which is the recommended setting for production. Impact An attacker without an account can run any SQL query with the same database permissions Craft has. They can read any table Craft can access, including users’ password hashes and GraphQL access tokens. On MySQL and MariaDB, they can also change data. Remediation Update to Craft CMS 4.18.10, 5.12.6, or 6.0.0-beta.4. If you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API. More details will be added to GHSA-vr5f-x4ch-vcpx https://github.com/craftcms/cms/security/advisories/GHSA-vr5f-x4ch-vcpx on January 4th, 2027, at the latest. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Red Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H Gravedad 4.0 9.30 Gravedad 4.0 txt CRITICAL Gravedad 3.1 (CVSS 3.1 Base Score) 9.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-139933",
+    "descripcion": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 9.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-137676",
+    "descripcion": "LimeSurvey Community Edition versions 7.12.1 through 7.14.0 contain a stored cross-site scripting vulnerability in the Central Participant Database attribute editor. An authenticated user with participant-panel create permission can submit an arbitrary key in the ParticipantAttributeNameLanguages array, which is saved as a language code without validation. When a user with permission to edit CPDB attributes opens the attribute, the stored key is returned in modal HTML without contextual output encoding and inserted with jQuery. The attacker-controlled script executes in the victim's LimeSurvey origin and can perform actions available to the victim's session. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 7.20 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-149877",
+    "descripcion": "The extension did not bind every refresh destination to the Postiz web origin that configured it and did not revalidate previously stored destinations before use. Version 2.0.1 checks both the requesting origin and refresh destination. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-149867",
+    "descripcion": "Postiz did not prevent other sites from framing its OAuth consent screen. A signed-in user could be misled about an authorization action. The fix restricts framing of consent pages while allowing the intended documentation embed separately. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-149870",
+    "descripcion": "Postiz did not invalidate earlier reset links after a successful password reset. The fix gives new reset links a 20-minute validity period and checks that the link was issued after the account’s last invalidation time. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 7.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-149876",
+    "descripcion": "Postiz exposed the organization API key to administrators without distinguishing a platform-super-admin-owned organization. The fix checks both the requesting user’s privileges and the organization’s ownership before returning the key. 10/12/2026 10/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-137352",
+    "descripcion": "LimeSurvey Community Edition versions 7.12.1 through 7.13.1 contain a stored cross-site scripting vulnerability in Map questions. An unauthenticated participant can save a crafted map answer that is later rendered without HTML attribute encoding when a saved response is resumed. A victim who opens the crafted resume link executes script in the LimeSurvey origin; when the victim is an authenticated administrator, the script can perform actions allowed by that administration session, including creating a privileged account. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 7.40 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-10",
+    "cve": "CVE-2026-92691",
+    "descripcion": "FromChat is a messaging platform with a Python backend service. Prior to 1.1.1, when YANDEX_OAUTH_REQUIRED is enabled, the legacy POST /register route in src/main/routes/account.py remains reachable without the Yandex proof enforced by POST /auth/steps/register/confirm. An unauthenticated attacker can use this alternate registration channel to create accounts without a Yandex ID, bypassing the anti-bot control and enabling mass account creation, public API scraping, and public-chat spam. This issue is fixed in 1.1.1. 10/12/2026 10/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 6.90 Gravedad 4.0 txt MEDIUM Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  }
+]
