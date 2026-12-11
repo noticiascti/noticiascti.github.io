@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-85735",
+    "descripcion": "mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging. Prior to 1.1.2, the Git-specific policy in src/mcp_shell_server/command_validator.py rejects only selected execution-capable git -c configuration keys, allowing other keys such as core.fsmonitor and diff.external to launch external commands. When git is permitted by ALLOW_COMMANDS or ALLOW_PATTERNS and an attacker can influence shell_execute arguments in a Git working directory, the attacker can use command-scoped Git configuration to bypass the command-name allowlist and execute arbitrary commands with the MCP server process privileges. This issue is fixed in 1.1.2. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 7.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-81874",
+    "descripcion": "KeyGuard Express provides API key authentication, rate limiting, and abuse prevention as Express.js middleware. Prior to 0.4.0, the requireOrgAccess middleware only checked that an org_admin token had an organization assigned. It did not check that the organization owned the targeted resource. A holder of any valid org_admin token scoped to one organization could rotate or revoke API keys belonging to other organizations through POST /keys/:keyId/rotate and DELETE /keys/:keyId. The same token could also view and modify other organizations' route rate limits through GET and PUT /orgs/:orgId/route-limits. This issue is fixed in version 0.4.0. 11/12/2026 11/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 7.20 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-148128",
+    "descripcion": "Cross-Site Request Forgery (CSRF) vulnerability in Josh Kohlbach SaveTo Wishlist Lite saveto-wishlist-lite-for-woocommerce allows Cross Site Request Forgery.This issue affects SaveTo Wishlist Lite: from n/a before 1.1.9.1. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-148129",
+    "descripcion": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for WooCommerce order-delivery-date-for-woocommerce allows Cross Site Request Forgery.This issue affects Order Delivery Date for WooCommerce: from n/a before 5.0.0. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-144168",
+    "descripcion": "Incorrect Privilege Assignment vulnerability in axew3.com WP w3all phpBB wp-w3all-phpbb-integration allows Privilege Escalation.This issue affects WP w3all phpBB: from n/a before 3.2.8.9. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-136496",
+    "descripcion": "PostgreSQL Anonymizer contains a vulnerability that exposes the statistics of masked columns and the secret salt to masked roles that use a non-default masking policy. The rules that mask the system catalogs are declared only for the default anon policy. When a deployment configures an additional masking policy through the anon.masking_policies setting and masks a role under it, that role is not covered by the catalog rules. It can read the raw statistics of the masked columns in pg_stats and pg_stats_ext, and the secret anon.salt in pg_db_role_setting, both of which are hidden from a role masked under the default policy. This re-exposes, for every non-default policy, the two information leaks that were fixed in PostgreSQL Anonymizer 3.3.0. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.70 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-136498",
+    "descripcion": "PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 9.90 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-136492",
+    "descripcion": "PostgreSQL Anonymizer contains a vulnerability that allows a masked role to read the authentic data when transparent dynamic masking is enabled. The query inside a CREATE TABLE AS, SELECT INTO or CREATE MATERIALIZED VIEW statement is not rewritten by the masking engine, so the new table contains the original values instead of the masked ones. This problem can be exploited by any masked user with the TEMPORARY privilege, which is granted to PUBLIC by default. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-136493",
+    "descripcion": "PostgreSQL Anonymizer contains a vulnerability that allows a user who owns a table, or a database, to inject arbitrary SQL into the masking queries and have it run with the privileges of the role that applies the masking rules. A table owner can declare a sampling rule with a security label such as `TABLESAMPLE BERNOULLI(10)`. The validation of this label only checks that it parses as a single statement; it does not enforce the `anon.restrict_to_trusted_schemas` protection and does not constrain the structure of the clause. An owner can therefore embed a function owned by the user inside the sampling arguments or the REPEATABLE clause, or extend the clause with a WHERE condition or a UNION that selects from an unrelated relation. The clause is inserted as-is into the masking queries, so the injected code runs when a privileged user applies static masking or when a masked role queries the table with transparent dynamic masking. This lets the owner execute a chosen function, or read the data that the masking role can read, as a confused deputy. The impact is limited to the privileges of the role that applies the masking rules, which cannot be a superuser while `anon.nosuperuser` is enabled (the default). The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-136494",
+    "descripcion": "PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo_*() pseudonymization functions are declared SECURITY DEFINER, are executable by PUBLIC, and accept a polymorphic seed argument of type ANYELEMENT. Inside the superuser security context, that seed is cast to text. A non-superuser can define a composite type and a cast to text backed by its own function in the temporary schema, then pass a value of that type to one of these functions, so that the attacker's cast function runs as the superuser. This bypasses the anon.nosuperuser and anon.restrict_to_trusted_schemas protections, which are only enforced in the masking engine. Exploitation requires that the fake-data tables have been loaded with anon.init(), the standard installation step for the pseudonymization functions. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions. 11/12/2026 11/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 9.90 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+  }
+]
