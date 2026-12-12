@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-150496",
+    "descripcion": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant resources without proper authorization, these inputs could expose credentials or grant broader execution authority. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-149992",
+    "descripcion": "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory. XML::Parser is a Perl module for parsing XML documents. When a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through @Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks. An attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data. 12/12/2026 12/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-150494",
+    "descripcion": "Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClient with tenant-controlled redirect behavior or delete a selected client. A namespace user may thereby influence cluster-wide authentication configuration through an ordinary Secret. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-63487",
+    "descripcion": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the entitlement REST API at /ws/1/entitlement/privilege passes the user-supplied filter query parameter to SearchFilter.getFilter, which concatenates the value into an LDAP search filter without RFC 4515 escaping. Any authenticated user, not only an administrator, can inject LDAP filter metacharacters to enumerate entitlement privilege names and metadata or extract directory data through blind LDAP injection. The manipulated searches may also affect policy-search or evaluation authorization. This issue is fixed in version 16.1.2. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 7.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-63488",
+    "descripcion": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, certificate authentication passes client-certificate Subject DN attribute values, including CN and UID, to AMCertStore.setSearchFilter, which concatenates the values into LDAP search filters without RFC 4515 escaping. An attacker able to present a client certificate containing LDAP filter metacharacters can alter the filter before authentication completes, notably in portal-gateway certificate authentication. The injected filter can match arbitrary directory entries to bypass authentication, enumerate directory data through blind LDAP injection, or cause denial of service through expensive wildcard queries. This issue is fixed in version 16.1.2. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 8.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-63463",
+    "descripcion": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the legacy /jaxrpc/* endpoint permits unauthenticated callers to register arbitrary callback URLs through registerNotificationURL and registerNotificationURL_idrepo. Each subsequent service-configuration change causes OpenAM to send an HTTP POST to the registered destinations, producing stored server-side request forgery that persists until the server restarts. An attacker can target internal services and cloud metadata endpoints, probe internal networks and ports, and obtain configuration-change details carried in notification payloads. This issue is fixed in version 16.1.2. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 7.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-63484",
+    "descripcion": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, POST /openam/ws/1/entitlement/listener accepts a callback url from an authenticated caller with entitlement or policy-administration delegation privileges without validating its scheme, host or address. Each policy creation, modification or deletion causes an HTTP POST to the persisted destination, enabling stored server-side request forgery against internal services and cloud metadata endpoints, persistent network or port probing with retries, and disclosure of realm, privilege-name and resource-pattern metadata in notification bodies. Registration persists until the listener is removed. In 16.1.1 the /ws/* servlet is non-functional by default because of an unrelated Jersey/Jakarta configuration regression, but the vulnerable code remains exploitable where the servlet is functional. This issue is fixed in version 16.1.2. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-63485",
+    "descripcion": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, certificate authentication with CRL checking and certificate distribution-point updates enabled fetches the CRL Distribution Point URL from a presented client certificate before completing PKIX trust-chain validation. An unauthenticated attacker can supply a self-signed certificate with a crafted crlDistributionPoints extension to induce server-side requests to arbitrary destinations before the untrusted certificate is rejected; a valid trusted certificate is not required. The requests can target internal services and cloud metadata endpoints and support internal network or port probing through response or timing differences. Possible file:// reachability on the server host is also reported. This issue is fixed in version 16.1.2. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-63467",
+    "descripcion": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the OpenID Connect dynamic client registration endpoint POST /oauth2/connect/register fetches the client-supplied sector_identifier_uri without validating the URL scheme, host or address. An attacker can induce a server-side HTTP GET to an arbitrary destination, including internal services and cloud metadata endpoints, and use blind response or timing differences for internal network and port probing. The unvalidated scheme also permits file:// reachability on the server host. Exploitation is unauthenticated when open dynamic client registration is enabled; otherwise a valid access token is required. This issue is fixed in version 16.1.2. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-11",
+    "cve": "CVE-2026-61787",
+    "descripcion": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the SAML 2.0 and ID-FF identity-provider discovery endpoints /saml2reader, /saml2writer, /idffreader and /idffwriter redirect browsers without validating the destination. An unauthenticated attacker can use CookieReaderServlet and CookieWriterServlet to redirect users from a trusted OpenAM domain to an arbitrary external site, enabling phishing and federation-flow confusion when a user follows a crafted link. This issue is fixed in version 16.1.2. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  }
+]
