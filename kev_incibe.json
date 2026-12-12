@@ -1,6 +1,31 @@
 [
   {
     "fecha": "2026-12-12",
+    "cve": "CVE-2026-150287",
+    "descripcion": "A vulnerability was detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this issue is some unknown functionality of the component RTSP OPTIONS Header Handler. The manipulation results in resource consumption. The attack can be executed remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way. 12/12/2026 12/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H Vector CVSS:2.0 AV:N/AC:L/Au:N/C:N/I:N/A:C Gravedad 4.0 7.70 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 7.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-12",
+    "cve": "CVE-2026-5744",
+    "descripcion": "A heap buffer overflow was found in QEMU's UEFI variable service emulation. When writing back an MM command response via the PIO path, the memcpy in uefi_vars_cmd_mm() copies more bytes than the buffer can hold, overflowing by 24 bytes. A malicious guest can trigger this to crash the QEMU process, resulting in a denial of service. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-12",
+    "cve": "CVE-2026-6425",
+    "descripcion": "A stack buffer overflow was found in QEMU's libvhost-user and libvduse libraries. When an indirect descriptor table crosses a memory region boundary, pointer arithmetic uses a byte count on a struct pointer, causing writes beyond the stack buffer. A malicious guest can exploit this to crash the vhost-user backend process or potentially execute code. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 5.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-12",
+    "cve": "CVE-2026-6502",
+    "descripcion": "A use-after-free vulnerability was found in QEMU's virtio-gpu virgl device. When a guest submits a duplicate resource_id in a create blob command, the g_autofree mechanism frees an existing resource still linked in the resource list, leading to use-after-free on subsequent lookups. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-12",
+    "cve": "CVE-2026-41440",
+    "descripcion": "A misaligned pointer cast was found in QEMU's UEFI variable service authentication path. A pointer from a shared buffer is cast to a struct without ensuring proper alignment, causing a SIGBUS crash on ARM and RISC-V architectures. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 3.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
+  },
+  {
+    "fecha": "2026-12-12",
     "cve": "CVE-2026-41435",
     "descripcion": "A heap buffer overflow was found in QEMU's UEFI variable service. The buffer size checks in GetVariable, GetNextVariable, QueryVariableInfo, and GetPayloadSize do not account for the mm_header prepended during DMA write-back, allowing a guest to overflow the buffer by 24 bytes. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
@@ -21,32 +46,7 @@
   },
   {
     "fecha": "2026-12-12",
-    "cve": "CVE-2026-149593",
-    "descripcion": "The Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.1.2 via the 'attributes[blockName]' parameter parameter. This makes it possible for authenticated attackers, with contributor-level access and above, to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
-  },
-  {
-    "fecha": "2026-12-12",
-    "cve": "CVE-2026-146735",
-    "descripcion": "The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'data.comment (JSON field inside POST `data`)' parameter in all versions up to, and including, 9.3.08.002 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected script is triggered only when a page embedding the [wppa type=\"contest\" ...] shortcode is loaded and a visitor clicks the rater's name in the contest results table. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-12",
-    "cve": "CVE-2026-147718",
-    "descripcion": "The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wppa-user-desc' parameter in all versions up to, and including, 9.3.08.002 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-12",
-    "cve": "CVE-2026-125872",
-    "descripcion": "The Quick Quiz WordPress plugin through 1.1 does not have proper authorisation checks on several of its quiz management actions, and the nonce protecting them is exposed to visitors on any page displaying a quiz, allowing unauthenticated users to modify, add to and take over existing quizzes, questions and answers, including which answers are marked correct. 12/12/2026 12/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
-  },
-  {
-    "fecha": "2026-12-12",
-    "cve": "CVE-2026-144398",
-    "descripcion": "The 워드프레스 결제 심플페이 – 우커머스 결제 플러그인 plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'refund_bank_account' parameter in all versions up to, and including, 5.7.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nonce required by the unauthenticated AJAX handler is emitted on the public WooCommerce order-tracking page and is identical for every logged-out visitor, making it freely obtainable without any prior account or interaction from a privileged user. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 7.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
-  },
-  {
-    "fecha": "2026-12-12",
-    "cve": "CVE-2026-121384",
-    "descripcion": "The ExpressTechSoftwares Discord Add-on for Paid Memberships Pro WordPress plugin through 2.0.1 does not verify that the targeted user belongs to the requester, nor check any capability, before disconnecting a member's Discord account and changing their Discord roles, allowing any authenticated user, such as a subscriber, to delete another member's stored Discord tokens and strip their roles in, or remove them from, the linked Discord server. 12/12/2026 12/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-41439",
+    "descripcion": "An out-of-bounds read was found in QEMU's UEFI variable service PKCS7 handling. The code accesses data at fixed offsets without verifying the input size, allowing a guest to trigger reads past the buffer end with short PKCS7 input. 12/12/2026 12/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 5.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   }
 ]
