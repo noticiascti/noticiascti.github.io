@@ -1,5 +1,57 @@
 [
   {
+    "activity": "Manufacturing",
+    "attackdate": "2026-12-09 00:00:00.000000",
+    "claim_url": "http://maa2yprc5pldyr5hjn246hw7i66wdhglnostqgqkcbuh4vyyeos4xxyd.onion/zzocdnsquuipzvsgzs",
+    "country": "IN",
+    "data_size": "1424.56 GB",
+    "description": "Dynamatic Technologies Limited designs and builds highly engineered products for Hydraulic, Aeronautic, Metallurgy and Security applications. With futuristic design, engineering and manufacturing facilities in Europe and India, we are able to meet customers’ exacting requirements on 6 continents.",
+    "discovered": "2026-12-13T15:23:06.715907+00:00",
+    "domain": "www.dynamatics.com",
+    "group": "Orova",
+    "press": {
+      "link": "https://www.ransomware.live/id/ZHluYW1hdGljcy5jb21AMjAyNi0xMi0wOQ==",
+      "source": "https://legal.economictimes.indiatimes.com/news/corporate-business/dynamatic-technologies-launches-probe-into-ransomware-attack-says-operations-unaffected/136601061",
+      "summary": "Dynamatic Technologies Limited a lancé une enquête suite à une cyberattaque par rançongiciel ayant affecté certains actifs informatiques de l'entreprise. La société a indiqué que ses opérations commerciales se poursuivent sans perturbation et a pris des mesures préventives et de confinement immédiatement après avoir pris connaissance de l'incident."
+    },
+    "ransom": null,
+    "screenshot": "https://images.ransomware.live/victims/6fddab39c4a84168a1fa7d60ad751cad.png",
+    "url": "https://www.ransomware.live/id/RHluYW1hdGljIFRlY2hub2xvZ2llcyBMaW1pdGVkQE9yb3Zh",
+    "victim": "Dynamatic Technologies Limited"
+  },
+  {
+    "activity": "Technology",
+    "attackdate": "2026-12-13T15:14:12.025882+00:00",
+    "claim_url": "",
+    "country": "CH",
+    "data_size": "147 MB",
+    "description": "Sector: Construction ERP | Status: FULL | Data size: 147 MB\nMyBat / MBA Construction SA / ASV Construction SA Construction project management platform — Martigny, Switzerland\nMyBat is the construction ERP of a Martigny family group — three companies running on one platform: MBA Construction SA (general construction), MyBat / MyBat Immobilier (real estate development) and ASV Construction SA. The platform was developed and hosted by their Swiss IT provider, whose compromised server we took it from. It manages their projects, payments, invoices, quotations, documents and e-signatures — the complete digital brain of the group.\nLeaks include Full production database — 16 construction projects (Les Jardins des Marais CHF 5.8M, LAEMA Vérossaz CHF 2.78M, Borgeat Vérossaz CHF 2.78M, Bâtiment Steve CHF 1.1M...), 41 sub-projects, 114 payment records totalling CHF 14,512,730 The discrepancy: 105 of those payments (CHF 14,056,074) are recorded UNBILLED in their own system, against CHF 656,094 invoiced — 96.9% of money moved with no matching invoice 30 user accounts with password hashes — the family group, subcontractors (ESC-SA, Twins Arredamenti, LTM, HA Renovation) and private clients 3,972 login sessions with JWT tokens — we held live access as their logged-in users 13 invoices, 18 quotations, 777 CFC construction cost codes, chats, comments, tickets 120 real documents / 158 MB — SIGNED CONTRACTS (Offre_8342signée, Devis 26000072signé, Contrat de courtage exclusif), signed construction plans (coffrage/armature/radier), electricians' plans, KONE elevator documents, the AG 2024 convocation, the participatory-loan financing document, and signed plus-value acceptances from named private client families Full source code of the platform — Node.js backend (29 models) + React Native mobile app, with the DEEP_SIGN e-signature integration Preprod database copy + all collections decoded to readable JSONL\nPrivate clients in the signed documents Named families and individuals who signed contracts, change orders and plus-value acceptances\nCompanies involved The three group companies, their subcontractors (esc-sa.ch, twinsarredamenti.it, ltm.com, borgeat-sa.ch), and their private clients.",
+    "discovered": "2026-12-13T15:14:12.456729+00:00",
+    "domain": "mybat.ch",
+    "group": "ven0m",
+    "press": null,
+    "ransom": null,
+    "screenshot": "",
+    "url": "https://www.ransomware.live/id/TXliYXQuY2hAdmVuMG0=",
+    "victim": "Mybat.ch"
+  },
+  {
+    "activity": "Not Found",
+    "attackdate": "2026-12-13T15:13:51.435419+00:00",
+    "claim_url": "",
+    "country": "CH",
+    "data_size": "95 MB",
+    "description": "Sector: POS App | Status: FULL | Data size: 95 MB\nKestuboua — app.kestuboua.ch Bar and ski-restaurant ordering platform — digital waiter, cashless payments\nKestuboua is a Swiss SaaS for mountain bars and ski restaurants: waiters take food and drink orders on a mobile app, customers pay by TWINT and card terminals, owners get dashboards and reports. The platform was built by their Swiss IT provider with an offshore Indian team and runs on their compromised server — along with the full bar database behind it.\nLeaks include Full source code of all 5 applications — backend (14 models incl. bars, orders, TWINT and MyPOS payments, ski stations), staff office, two mobile apps, task tracker The Firebase service account with PRIVATE KEY inside the repo — push access to every installed phone TWINT payment certificates (secret.p12) + MyPOS integration with the provider's own private key The full bar database — 9 venues with addresses (ski bars, après-ski, restaurants), 86,280 orders worth CHF 1,222,431, complete menus with prices, printers, staff accounts 2,105 users — every order is the itemized consumption of a NAMED person: full name, email, Firebase push token, what they drank, when, and how they paid 23,621 MyPOS + 5,319 TWINT payment records, 13 card terminals (TIDs held), refunds and failed payments Live admin access documented: superadmin/superadmin at the staff app, read/write database credentials for their cloud cluster (759 users, 56 bars, 1,895 orders) Growth curve from their own data: 2,896 orders in 2023 → 35,110 in 2025 — the business was growing every year until we took it",
+    "discovered": "2026-12-13T15:13:52.108807+00:00",
+    "domain": "app.kestuboua.ch",
+    "group": "ven0m",
+    "press": null,
+    "ransom": null,
+    "screenshot": "",
+    "url": "https://www.ransomware.live/id/S2VzdHVib3VhQHZlbjBt",
+    "victim": "Kestuboua"
+  },
+  {
     "activity": "Retail & E-Commerce",
     "attackdate": "2026-12-13T14:26:58.822158+00:00",
     "claim_url": "https://codice-ledger.io#Philippine%20grocery%20business",
