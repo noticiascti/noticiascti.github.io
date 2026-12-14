@@ -21,8 +21,13 @@
   },
   {
     "fecha": "2026-12-14",
-    "cve": "CVE-2025-8387",
-    "descripcion": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the ..."
+    "cve": "CVE-2026-143466",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Remove IPV6_ADDRFORM. Recently, IPV6_ADDRFORM has received many AI-driven bug reports. Fixing them properly would needlessly churn the fast paths in TCP and UDP. IPV6_ADDRFORM was initially introduced ..."
+  },
+  {
+    "fecha": "2026-12-14",
+    "cve": "CVE-2026-143204",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + ..."
   },
   {
     "fecha": "2026-12-14",
@@ -41,12 +46,7 @@
   },
   {
     "fecha": "2026-12-14",
-    "cve": "CVE-2024-4367",
-    "descripcion": "A type check was missing when handling fonts in PDF.js, which would allow arbitrary JavaScript execution in the PDF.js context. This vulnerability affects Firefox < 126, Firefox ESR < 115.11, and Thunderbird < 115.11."
-  },
-  {
-    "fecha": "2026-12-14",
-    "cve": "CVE-2026-145705",
-    "descripcion": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+    "cve": "CVE-2025-8387",
+    "descripcion": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the ..."
   }
 ]
