@@ -21,6 +21,16 @@
   },
   {
     "fecha": "2026-12-14",
+    "cve": "CVE-2026-109618",
+    "descripcion": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request ..."
+  },
+  {
+    "fecha": "2026-12-14",
+    "cve": "CVE-2026-109619",
+    "descripcion": "PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may ..."
+  },
+  {
+    "fecha": "2026-12-14",
     "cve": "CVE-2026-143204",
     "descripcion": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + ..."
   },
@@ -36,17 +46,7 @@
   },
   {
     "fecha": "2026-12-14",
-    "cve": "CVE-2026-109618",
-    "descripcion": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request ..."
-  },
-  {
-    "fecha": "2026-12-14",
     "cve": "CVE-2026-135352",
     "descripcion": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network."
-  },
-  {
-    "fecha": "2026-12-14",
-    "cve": "CVE-2025-8387",
-    "descripcion": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the ..."
   }
 ]
