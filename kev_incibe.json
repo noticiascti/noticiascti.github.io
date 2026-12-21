@@ -1,52 +1,52 @@
 [
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-155940",
-    "descripcion": "### Summary Starlette's router accepted request paths with a trailing newline (`%0A`), allowing a request such as `/admin%0A` to match the `/admin` route. ### Impact Applications relying on an upstream reverse proxy, API gateway, ingress controller, or middleware to enforce exact path-based access controls can have those rules bypassed when the front layer forwards `/admin%0A` and Starlette dispatches it to `/admin` ([CWE-436](https://cwe.mitre.org/data/definitions/436.html)). Frameworks built on Starlette, such as FastAPI, are also affected. Applications that enforce authorization on endpoints or route dependencies rather than exact path matching are not affected. ### Mitigation Upgrade to Starlette `1.11.1` or later. As defense in depth, do not rely solely on exact path-string comparisons in proxies or middleware for authorization. 19/12/2026 19/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-135447",
+    "descripcion": "The AJAX Auth WordPress plugin before 4.6.2 does not limit, throttle or invalidate failed attempts at its emailed two-factor verification code, allowing an attacker who already knows a user's password to brute-force the six-digit code and log in as that user, including administrators, bypassing two-factor authentication. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-155714",
-    "descripcion": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) SSH configuration access controls may allow to potentially execute code with elevated permissions. 19/12/2026 19/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H Gravedad 4.0 8.50 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-135448",
+    "descripcion": "The AJAX Auth WordPress plugin before 4.6.2 does not require the pending second factor to be completed before letting the account holder register a new passkey during a two-factor login, allowing an attacker who knows a user's password to add their own passkey to that account and then log in with it, bypassing the user's existing second factor (up to administrator account takeover), when passkeys are enabled as a two-factor method, which is not the default. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-155715",
-    "descripcion": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) in webserver privilege management may allow to potentially execute code with elevated permissions. 19/12/2026 19/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H Gravedad 4.0 8.50 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-135191",
+    "descripcion": "The WP phpMyAdmin WordPress plugin before 5.2.3.04 does not protect its bundled phpMyAdmin until an administrator opens the WP phpMyAdmin WordPress plugin before 5.2.3.04's settings page, so after activation or any WP phpMyAdmin WordPress plugin before 5.2.3.04 update unauthenticated visitors can reach a working phpMyAdmin login form, disclosing its version and allowing database credential guessing against the site's database server. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-155716",
-    "descripcion": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to cause memory corruption, potentially leading to arbitrary code execution or denial of service through a specially crafted firmware package. 19/12/2026 19/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H Gravedad 4.0 8.60 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 9.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-132086",
+    "descripcion": "The Quiz and Survey Master (QSM) WordPress plugin before 11.3.4 does not properly sanitise and escape a quiz's custom CSS before outputting it on pages embedding the quiz when the legacy renderer is in use, which could allow users with a role as low as contributor to perform Stored Cross-Site Scripting attacks against high-privilege users such as admins. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-155713",
-    "descripcion": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) may allow an unauthorized access to protected firmware contents. 19/12/2026 19/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N Gravedad 4.0 6.90 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 6.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-132076",
+    "descripcion": "The JetHost Total Care WordPress plugin before 2.5.2 does not properly sanitise and escape some of its settings before writing them to the wp-config.php file, allowing users with the administrator role on a site of a multisite network to inject arbitrary PHP code that is executed across the whole network. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-152009",
-    "descripcion": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the default container. Version 4.0.0 fixes the issue. 19/12/2026 19/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 9.40 Gravedad 4.0 txt CRITICAL Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-130887",
+    "descripcion": "The Redirection for Contact Form 7 WordPress plugin before 3.2.19 does not verify that a post being deleted through one of its action-management requests belongs to the Redirection for Contact Form 7 WordPress plugin before 3.2.19, allowing users with the Editor role and above to trash any post on the site, including content types they are not otherwise permitted to delete such as navigation menus and global styles. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-150281",
-    "descripcion": "a-template.js is a JavaScript template engine. In versions up to and including 0.8.1, the updateDataByString, remove, and removeDataByString helpers walk attacker-controlled paths from template data attributes without blocking prototype names such as __proto__, constructor, or prototype. When an application renders untrusted markup, this can modify Object.prototype or Function.prototype and affect later template updates and other code in the page. Version 0.8.2 fixes the issue. 19/12/2026 19/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 5.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-129439",
+    "descripcion": "The WP SAML Auth WordPress plugin before 2.3.5 does not ensure the signature validated on a SAML response covers the element the user identity is read from, allowing unauthenticated attackers to forge a response via signature wrapping and log in as any user, including administrators, when they can supply a single artifact signed by the configured identity provider. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-19",
-    "cve": "CVE-2026-128977",
-    "descripcion": "Use-after-free in the NXP Vivante/Galcore GPU kernel driver's DRM/Galcore bridge may allow a local low-privileged attacker to release video memory prematurely through the DRM interface, potentially resulting in arbitrary kernel memory modification and privilege escalation. The affected code is built only when gcdENABLE_DRM is enabled, a setting intended for Android configurations of NXP i.MX SoCs that integrate a Vivante GPU. Affected versions: 6.4.11.p3 and before. Fixed in version 6.4.11.p4. 19/12/2026 19/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-128900",
+    "descripcion": "The Photo & Video Reviews for WooCommerce — PVR Media Reviews WordPress plugin before 1.3.8 does not properly validate the type of files uploaded with reviews, allowing unauthenticated users to upload arbitrary files, including PHP files, and achieve remote code execution. 20/12/2026 20/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   },
   {
-    "fecha": "2026-12-18",
-    "cve": "CVE-2026-155920",
-    "descripcion": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process memory. 18/12/2026 18/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H Gravedad 4.0 9.30 Gravedad 4.0 txt CRITICAL Gravedad 3.1 (CVSS 3.1 Base Score) 9.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) CRITICAL"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-128326",
+    "descripcion": "FreeRDP from 2.0.0 before 3.34.0 contains a heap buffer over-read in nsc_encode_argb_to_aycocg_sse2() that reads full 8-pixel groups when the width is not a multiple of 8. Authenticated clients negotiating NSCodec can receive up to 27 transformed bytes of server heap in luma padding columns, or crash the server if the adjacent memory is unmapped. 20/12/2026 20/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:L Gravedad 4.0 2.30 Gravedad 4.0 txt LOW Gravedad 3.1 (CVSS 3.1 Base Score) 4.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
-    "fecha": "2026-12-18",
-    "cve": "CVE-2026-155916",
-    "descripcion": "FastGPT 4.13.2 through 4.18.3 contains a CSV formula injection vulnerability in the exportLogs endpoint because chat variable columns bypass sanitizeCsvField and are written unchanged. Unauthenticated attackers with an anonymous share link can submit chat variable values beginning with formula characters like = that execute when team members open exported logs in spreadsheets. 18/12/2026 18/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N Gravedad 4.0 5.30 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 5.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "fecha": "2026-12-20",
+    "cve": "CVE-2026-128327",
+    "descripcion": "FreeRDP from 3.0.0 before 3.34.0 contains a heap overflow vulnerability in freerdp_client_populate_rdp_file_from_settings() caused by a 32-bit size wrap when sizing the selectedmonitors string. Attackers can supply a .rdp file with over 390 million selectedmonitors values that an application imports and re-saves, causing out-of-bounds heap writes of digits and commas. 20/12/2026 20/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L Gravedad 4.0 2.00 Gravedad 4.0 txt LOW Gravedad 3.1 (CVSS 3.1 Base Score) 3.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
   }
 ]
