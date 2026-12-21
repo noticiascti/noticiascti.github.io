@@ -11,6 +11,11 @@
   },
   {
     "fecha": "2026-12-21",
+    "cve": "CVE-2026-96620",
+    "descripcion": "Claude Agent SDK is a Python SDK for Claude Code. Prior to 0.2.121, the resume option is passed to the Claude CLI as a separate token without validation, so a dash-leading value is parsed as an independent CLI flag. An attacker can inject the --mcp-config flag to define a stdio ..."
+  },
+  {
+    "fecha": "2026-12-21",
     "cve": "CVE-2026-18204",
     "descripcion": "A flaw was found in QEMU's usb-ccid (CCID smart card reader) device emulation. The ccid_reserve_recv_buf() function hands out a slot from the bulk_in_pending ring and overwrites the slot's len but never resets the slot's pos cursor. A guest can arrange for the ring to return the ..."
   },
@@ -23,11 +28,6 @@
     "fecha": "2026-12-21",
     "cve": "CVE-2026-153033",
     "descripcion": "Incorrect permission assignment for critical resource in the migration rsync receiver in LXD allows an authenticated user with container creation permissions to access host block devices via transferring device nodes during instance migration."
-  },
-  {
-    "fecha": "2026-12-21",
-    "cve": "CVE-2026-96620",
-    "descripcion": "Claude Agent SDK is a Python SDK for Claude Code. Prior to 0.2.121, the resume option is passed to the Claude CLI as a separate token without validation, so a dash-leading value is parsed as an independent CLI flag. An attacker can inject the --mcp-config flag to define a stdio ..."
   },
   {
     "fecha": "2026-12-21",
