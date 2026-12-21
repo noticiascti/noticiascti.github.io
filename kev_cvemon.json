@@ -11,11 +11,6 @@
   },
   {
     "fecha": "2026-12-21",
-    "cve": "CVE-2026-150035",
-    "descripcion": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in the AzureCluster and AzureManagedControlPlane controllers. Other controllers that convert an AzureClusterIdentity into credentials did not ..."
-  },
-  {
-    "fecha": "2026-12-21",
     "cve": "CVE-2026-142748",
     "descripcion": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
   },
@@ -41,12 +36,17 @@
   },
   {
     "fecha": "2026-12-21",
-    "cve": "CVE-2026-143945",
-    "descripcion": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from ..."
+    "cve": "CVE-2026-18204",
+    "descripcion": "A flaw was found in QEMU's usb-ccid (CCID smart card reader) device emulation. The ccid_reserve_recv_buf() function hands out a slot from the bulk_in_pending ring and overwrites the slot's len but never resets the slot's pos cursor. A guest can arrange for the ring to return the ..."
   },
   {
     "fecha": "2026-12-21",
-    "cve": "CVE-2025-4123",
-    "descripcion": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not ..."
+    "cve": "CVE-2026-144214",
+    "descripcion": "Currently trending CVE - Hype Score: 3"
+  },
+  {
+    "fecha": "2026-12-21",
+    "cve": "CVE-2026-143945",
+    "descripcion": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from ..."
   }
 ]
