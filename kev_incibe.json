@@ -1,6 +1,46 @@
 [
   {
     "fecha": "2026-12-23",
+    "cve": "CVE-2026-144256",
+    "descripcion": "The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.1.23 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the plugin's 'Convert AMP to WP theme (Beta)' option to be enabled (disabled by default) and the malicious comment to be approved past moderation. 23/12/2026 23/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 7.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-23",
+    "cve": "CVE-2026-118520",
+    "descripcion": "The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.3.0 via the '' parameter parameter. This is due to missing allow-list validation of the attacker-supplied sanitize_callback key in QueryBuilder::sanitize_value() before passing it to call_user_func_array(). This makes it possible for authenticated attackers, with subscriber-level access and above, to execute code on the server. A subscriber-level user can satisfy the ownership precondition by first creating their own Bookster customer record via POST /wp-json/bookster/v1/as-customer/profile, after which no additional configuration or interaction is required. 23/12/2026 23/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-23",
+    "cve": "CVE-2026-120682",
+    "descripcion": "The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.1.23 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The attack requires only that a submitted comment passes routine admin moderation, as WordPress core comment kses permits the crafted payload — a kses-legal abbr element with an entity-encoded img onerror sibling — and does not govern the plugin's render-time transformation that ultimately promotes the payload to live HTML. 23/12/2026 23/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-23",
+    "cve": "CVE-2026-126702",
+    "descripcion": "The Advanced Spoiler plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (shortcode `show` attribute inside the comment body)' parameter in all versions up to, and including, 2.02 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the plugin's \"Simple\" mode to be enabled, as the vulnerable onclick interpolation path in _replace() is only active in that mode; the default mode is \"jquery\". 23/12/2026 23/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 7.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+  },
+  {
+    "fecha": "2026-12-23",
+    "cve": "CVE-2026-135634",
+    "descripcion": "The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ampforwp_filtered_post_ids' parameter in all versions up to, and including, 1.1.23 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the plugin's Facebook Instant Articles option (fb-instant-article-switch) to be enabled for Contributor-level attackers to obtain a valid nonce; Editor-level and above can exploit this regardless of that setting. 23/12/2026 23/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.40 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-23",
+    "cve": "CVE-2026-158087",
+    "descripcion": "A vulnerability has been found in NASA CryptoLib up to 1.5.2. This issue affects the function sa_create of the file src/sa/internal/sa_interface_inmemory.template.c of the component SDLS Extended Procedures SA interface. The manipulation leads to out-of-bounds write. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet. 23/12/2026 23/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L Vector CVSS:2.0 AV:N/AC:L/Au:S/C:P/I:P/A:P Gravedad 4.0 2.10 Gravedad 4.0 txt LOW Gravedad 3.1 (CVSS 3.1 Base Score) 6.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-23",
+    "cve": "CVE-2026-137310",
+    "descripcion": "The Quiz and Survey Master (QSM) – Quiz Maker & Survey Maker plugin for WordPress is vulnerable to unauthorized access due to a missing capability check on the qsm_load_all_quiz_questions_ajax AJAX handler in all versions up to, and including, 11.1.2. This makes it possible for authenticated attackers, with Subscriber-level access and above, to dump all quiz questions. 23/12/2026 23/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-23",
+    "cve": "CVE-2026-153412",
+    "descripcion": "Use of hard-coded cryptographic key in ASUS ProArt PA32UCX allows remote users to obtain an HDCP 2.x receiver private key from the publicly available firmware update image. Refer to the 'Security Update for ASUS ProArt PA32UCX ' section on the ASUS Security Advisory for more information. 23/12/2026 23/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-23",
     "cve": "CVE-2026-157171",
     "descripcion": "A flaw has been found in NASA CryptoLib up to 1.5.1. This affects the function Crypto_AOS_ProcessSecurity of the file src/core/crypto_aos.c. This manipulation causes integer underflow. Remote exploitation of the attack is possible. The exploit has been published and may be used. Upgrading to version 1.5.2 mitigates this issue. Patch name: 36062d759f5460a89dbc35749f721c8ae5a21312. It is suggested to upgrade the affected component. 23/12/2026 23/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L Vector CVSS:2.0 AV:N/AC:L/Au:N/C:P/I:P/A:P Gravedad 4.0 5.50 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 7.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
   },
@@ -8,45 +48,5 @@
     "fecha": "2026-12-23",
     "cve": "CVE-2026-157172",
     "descripcion": "A vulnerability has been found in NASA CryptoLib up to 1.5.1. This impacts the function Crypto_TM_Do_Decrypt of the file src/core/crypto_tm.c of the component TM Security Processing. Such manipulation leads to integer underflow. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way. 23/12/2026 23/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L Vector CVSS:2.0 AV:N/AC:L/Au:N/C:P/I:P/A:P Gravedad 4.0 5.50 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 7.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-157173",
-    "descripcion": "A vulnerability was found in DrayTek Vigor2960 1.5.1.9. Affected is an unknown function. Performing a manipulation results in insufficiently random values. The attack is possible to be carried out remotely. The attack's complexity is rated as high. The exploitability is told to be difficult. The exploit has been made public and could be used. The vendor explains: \"The fw version is outdated. And 3900 is EoL, [t]he support is unavailable.\" This vulnerability only affects products that are no longer supported by the maintainer. 23/12/2026 23/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N Vector CVSS:2.0 AV:N/AC:H/Au:N/C:P/I:N/A:N Gravedad 4.0 2.90 Gravedad 4.0 txt LOW Gravedad 3.1 (CVSS 3.1 Base Score) 3.70 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-149785",
-    "descripcion": "Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend. Mail::Make is a strict, fluent MIME email builder. smtpsend takes the envelope recipients from every in the To, Cc and Bcc headers, and the envelope sender from the first in From, without parsing the addresses. A header such as \"Alice \" names one mailbox, but smtpsend sends the message to both addresses. An attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient. 23/12/2026 23/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-149786",
-    "descripcion": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt. Mail::Make is a strict, fluent MIME email builder. The S/MIME methods serialise the whole message, Bcc header included, before signing or encrypting it. smtpsend removes Bcc before sending, but for S/MIME output this changes only a parsed copy of the headers, and the original bytes are sent. 23/12/2026 23/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-149787",
-    "descripcion": "Mail::Make::GPG versions before 0.24.0 for Perl pass recipients starting with a dash to gpg as options when fetching keys with AutoFetch. Mail::Make is a strict, fluent MIME email builder. With AutoFetch and KeyServer set, gpg_encrypt and gpg_sign_encrypt run gpg --locate-keys for each recipient, with no -- before the address. A value such as --status-file=/path/x@example.com is valid local-part text and can pass an address check. An attacker who chooses a recipient address can create or truncate files the application can write, or send the key lookup to a server of their choice. 23/12/2026 23/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-149788",
-    "descripcion": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added. Mail::Make is a strict, fluent MIME email builder. For a message with one part, as_entity uses the stored part as the top entity and adds every message header to it, Bcc included. A part added later, such as with attach, wraps the stored part in a new multipart entity, and smtpsend removes Bcc only from the new top entity. 23/12/2026 23/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-149789",
-    "descripcion": "Mail::Make::Entity versions before 0.24.0 for Perl leave an encoded copy of every file attachment in the shared temporary directory. Mail::Make is a strict, fluent MIME email builder. encode_body writes the base64 or quoted-printable encoding of each attachment read from a file to a new temporary file. The file is created with mode 0666 less the umask, which is world-readable under the common umask 022, and is never removed. Local users can read the attachments an application sends, after the message has been sent. 23/12/2026 23/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-149790",
-    "descripcion": "Mail::Make::Entity versions before 0.24.0 for Perl allow an attachment filename to add Content-Type parameters. Mail::Make is a strict, fluent MIME email builder. build copies the filename into the Content-Type name parameter, and a value already wrapped in double quotes is written unescaped. The filename \"invoice.pdf\"; name=\"invoice.exe\" produces a second name parameter. An attacker who chooses an attachment filename can add a name or name* parameter with a different extension, or a charset parameter. 23/12/2026 23/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
-  },
-  {
-    "fecha": "2026-12-23",
-    "cve": "CVE-2026-151777",
-    "descripcion": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message. Crypt::PK::RSA provides RSA public key cryptography. The bundled libtommath picks a reduction method for modular exponentiation from the form of the modulus. The method meant for a modulus just below a power of two is picked whenever at least half of the modulus digits are all ones, wherever they sit. When they are the low digits, each pass of that reduction removes about one bit, so a reduction takes about as many multiplications as the modulus has bits. Nothing checks the form of an imported modulus. An attacker who can supply an RSA public key, even one with a 4096-bit modulus, can make each signature verification with it take seconds of CPU time. 23/12/2026 23/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   }
 ]
