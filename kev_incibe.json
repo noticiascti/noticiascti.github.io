@@ -1,6 +1,16 @@
 [
   {
     "fecha": "2026-12-24",
+    "cve": "CVE-2026-159231",
+    "descripcion": "Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9 was a separate discovery of this issue. 24/12/2026 24/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-24",
+    "cve": "CVE-2026-149253",
+    "descripcion": "A vulnerability exists in ASTEMPO SMART plus and in the ポニークリーニング applications for Android and iOS based on it, where credentials are insufficiently protected, and an attacker may be able to obtain credentials stored within the application. 24/12/2026 24/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:P/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.0/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N Gravedad 4.0 5.10 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 4.60 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-24",
     "cve": "CVE-2026-159219",
     "descripcion": "dtSearch Engine before 2026.02 mishandles document parsing, aka a \"potentially critical issue.\" This is used in the dtSearch Engine developer SDK, dtSearch Desktop, dtSearch Network, dtSearch Web, and dtSearch Publish before 2026.02 (build 8873). It allows an attacker who can supply a document for indexing or conversion to cause a denial of service (process crash) or possibly execute arbitrary code. 24/12/2026 24/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
   },
@@ -38,15 +48,5 @@
     "fecha": "2026-12-24",
     "cve": "CVE-2026-159197",
     "descripcion": "Forgejo before 15.0.15 and 16.x before 17.0.5, when a trusted CA is configured, allows SSH access to unintended user accounts because of mishandling of the sharing of a single database table across disparate SSH-related objects. 24/12/2026 24/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-24",
-    "cve": "CVE-2026-83604",
-    "descripcion": "SNClient (Secure Naemon Client) is a general-purpose monitoring agent designed as an alternative to NRPE and NSClient++. In versions 0.44 and earlier, a low-privileged local user who can identify SNClient's predictable HTTP configuration cache file can poison it. On reload or restart, SNClient accepts the existing cached contents if it cannot refresh the shared file, letting the user change effective monitoring configuration or prevent startup. Network listeners, authentication settings, and module settings can be changed through the injected configuration. Version 0.45 fixes the issue. 24/12/2026 24/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:H/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 5.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
-  },
-  {
-    "fecha": "2026-12-24",
-    "cve": "CVE-2026-158693",
-    "descripcion": "URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding. URI::Template expands URI templates (RFC 6570). Variable values and list elements are NFKC-normalized before they are percent-encoded. A character with an ASCII compatibility form is emitted as that ASCII text, not as its percent-encoded UTF-8 octets. U+2025 expands to \"..\", and fullwidth letters expand to ASCII letters. RFC 6570 has no such step. An application that checks a value and then expands it sends a different value from the one it checked. An attacker can get \"..\", a reserved name or another user's identifier past a check that rejects them. 24/12/2026 24/12/2026 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
   }
 ]
