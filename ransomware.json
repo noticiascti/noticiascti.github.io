@@ -1,5 +1,21 @@
 [
   {
+    "activity": "Retail & E-Commerce",
+    "attackdate": "2026-12-25T06:56:00+00:00",
+    "claim_url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/instacart/",
+    "country": "US",
+    "data_size": "74.2 MB",
+    "description": "Instacart is the US grocery delivery marketplace - 10.6k corporate staff and a shopper network across the US and Canada.\n\nWe hold an internal data pack pulled from Instacart's corporate estate: 63 files, 74 MB zipped (~255 MB unpacked), spanning Slack, Salesforce, retail partner exports, catalog data, sensitive PDFs and agent logs.\n\n- Slack: 28,677 users with 23,640 emails, 11,633 phone numbers and 14,037 job titles (20 admins, 3 owners); 5,151 active non-bot staff (4,208 with a phone on file); 850 active apps/bots; 452 scraped Slack messages flagged for credentials/PII (Blazer URLs, pgbouncer configs) plus approved-apps and Snowflake intel JSONs\n- CRM: 3 Salesforce agent HAR exports (110 MB, 88 MB, 2 MB) with contacts, email addresses, phone numbers and cases; 26 customer complaint PDFs/EMLs with names, emails and order details\n- Retailer: 14 account/contact CSVs (1,413 rows) with Salesforce IDs for retailer accounts and contacts (Vitalrentcloud LLC, Toms Liquor LLC, Tamarv LLC, Shamrock Motors, and others)\n- Catalog: 268 MB full product catalog export, a store item/price export, and ALDI Sud receipt JSON (Yocuda) with signed receipt URLs\n- PDFs: Azure B2C secret-key email thread, Pernod Ricard JBP, alcohol receivables/Stripe reconciliation, Partner Central user guide, Stripe Ads user list; plus an index of the full 428-document, 580 MB sensitive-docs archive\n- Credentials/intel: 2 valid whitelabel Basic Auth logins (aldi-uk-sfp, gday-groceries-sfp), the PWMW OIDC secret from a Slack 1Password share, Snowflake account with service accounts (e.g. FRAUD_PII_MACHINEACCOUNT); legacy Slack token, Salesforce session IDs and Genesys tokens are expired\n- Logs: MCP usher API export, two agent console logs\n\nSample rows:\n\n  S*****n L*******   Senior SRE                       s****@instacart.com   415***-****\n  Q******n           Site Reliability Engineer        q******n@instacart.com   415***-****\n\nRead this first. Slack is the core of the pack: 23,641 non-bot accounts, 11,633 phones with titles and timezone; the 5,151-person active roster is the cleanest call list. The retailer CSVs are partner-side accounts and contacts, not consumer data. The HARs are agent-session exports with limited record counts; the complaints add 26 real customer cases. The whitelabel Basic Auth logins and the PWMW OIDC secret were valid at collection; Snowflake is key-pair auth with no raw key in the pack. No password hashes.\n\nref 11 - We're asking $400,000 in XMR to make this disappear. Reach out before the timer runs out.\n\nXMR: 86rRxTKYMwaUBq52AwqkNwgtof482sLTwZPkYGpvsj9X3TVjGxJomeZHBf2GPyY1Hz91xXEMcYbfoPdsM6df41FjUXP2nCW\n\nEmail: northunc@proton.me\nSession ID: 0502cb69a3fb7efdfd4532d0ac6dd9b9e64cdd88dd6b63545a32c513ab9ded292e [Sector: Retail, Technology, Other]",
+    "discovered": "2026-12-25T07:22:10.174301+00:00",
+    "domain": "",
+    "group": "emperador",
+    "press": null,
+    "ransom": null,
+    "screenshot": "https://images.ransomware.live/victims/739e5849de9635b90ed696219356499e.png",
+    "url": "https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg==",
+    "victim": "Instacart"
+  },
+  {
     "activity": "Transportation",
     "attackdate": "2026-12-25T01:34:00+00:00",
     "claim_url": "http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion",
