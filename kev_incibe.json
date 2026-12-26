@@ -1,52 +1,52 @@
 [
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-90663",
-    "descripcion": "A protection mechanism failure in the local management and control channel of the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows an unprivileged local user to read the channel's authentication token and issue a bounded set of management commands, the most damaging of which uninstalls the agent. The control interface listens on the local loopback address and relies on a token that non-privileged local users can read, so the token does not form a real authentication boundary. The reachable commands affect only the Stellar Cyber agent and do not give arbitrary command execution or operating-system-level access. Exploitation requires local access to the affected host as an unprivileged user and is not possible over the network. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 5.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-159680",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Hametuha Gianism gianism allows Stored XSS.This issue affects Gianism: from n/a before 6.0.4. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-90664",
-    "descripcion": "An \"exposure of sensitive information to an unauthorized actor\" issue in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows an unprivileged local user to read the generated diagnostic (phonehome) package and recover sensor configuration data. The sensor writes the package to a location that non-privileged local users can read and pulls in configuration files recursively, including the registration token files, so their sensitive values travel into the package. The recoverable data covers the sensor's own configuration and diagnostic output from that host. Exploitation requires local access to the affected host as an unprivileged user and is not possible over the network. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-159685",
+    "descripcion": "Missing Authorization vulnerability in Aguila Technologies WP Customer Area customer-area allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WP Customer Area: from n/a before 8.5.1. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-90665",
-    "descripcion": "OS command injection in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows a local attacker who can modify the sensor configuration or control the management channel to run arbitrary operating-system commands as NT AUTHORITY\\SYSTEM. The fast-path client launch, the phonehome log upload, and the software update download each build a command string from configuration and management values and pass it to a command shell, and thus those values are read as command syntax rather than as data. Exploitation requires write access to the sensor configuration or control of the management channel on the affected host and is not possible over the network. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 8.20 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+    "cve": "CVE-2026-159732",
+    "descripcion": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Designinvento DirectoryPress directorypress allows PHP Local File Inclusion.This issue affects DirectoryPress: from n/a before 3.7.2. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-78120",
-    "descripcion": "In HAProxy through 3.4.2, an out-of-bounds write occurs because sample converters advance the sample's data pointer (smp->data.u.str.area) without decrementing the recorded buffer capacity (smp->data.u.str.size), leaving stale metadata that overstates the true residual allocation. When such a shifted sample is consumed as a larger binary stick-table key, smp_to_stkey() trusts the inflated capacity and skips duplication before zero-padding, producing a remotely triggerable heap out-of-bounds write. This can lead to a Denial of Service (DoS) attack vector for servers with this possible configuration. This affects eth.data/eth.src/ip.data in 3.4.x only (and does not affect any HAProxy Enterprise versions); bytes() in 3.0 through 3.4.x (3.0 through 3.3 for HAProxy Enterprise); and ltrim() across all supported versions (2.6 through 3.3 for HAProxy Enterprise) 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+    "cve": "CVE-2026-159737",
+    "descripcion": "Missing Authorization vulnerability in Designinvento DirectoryPress directorypress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects DirectoryPress: from n/a before 3.7.2. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 4.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-90661",
-    "descripcion": "An \"Insertion of sensitive information into a log file\" issue in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows a local attacker (with file system access) to recover sensor registration metadata. The token-decoding component writes the decoded registration token to a log file that non-privileged local users can read, exposing the cloud manager address, the one-time registration token, and its expiration in cleartext, none of which are reusable authentication credentials. Exploitation requires local file system access on the affected host and is not possible over the network. NOTE: if a installation wants to remove the embedded cryptographic key, then an update to 7.0.0 is needed. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 3.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
+    "cve": "CVE-2026-159740",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HashThemes Hash Form hash-form allows Stored XSS.This issue affects Hash Form: from n/a before 1.5.4. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-90662",
-    "descripcion": "Incorrect permission assignment on the sensor configuration directory in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows an unprivileged local user to escalate privileges by planting a control-task file that a scheduled task then runs as NT AUTHORITY\\SYSTEM. Non-privileged users can write to the configuration directory, and the identity check on the task file does not fail closed, so a planted file is accepted as authorized instead of rejected. Exploitation requires local access to the affected host as an unprivileged user and is not possible over the network. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 6.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-159741",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HashThemes Super Product Filter super-product-filter allows Stored XSS.This issue affects Super Product Filter: from n/a before 2.1.4. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-50319",
-    "descripcion": "A missing authentication vulnerability in the Stellar Cyber Agent Sensor before 6.4.0 allows a local low-privileged user on the host to issue commands to a local control interface, resulting in loss of agent availability and limited disclosure of agent configuration metadata. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 6.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+    "cve": "CVE-2026-158764",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Reflected XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.25. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 7.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-50320",
-    "descripcion": "Insecure storage of sensor registration metadata in the Stellar Cyber Agent Sensor for Windows before 6.4.0 allows a local attacker with file system access to recover the registration metadata. The file is encrypted using a key embedded in the agent binary, so the encryption does not effectively protect its contents. The exposed data is limited to registration-time metadata (cloud manager address, one-time registration token, expiration) and does not include reusable authentication credentials. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 3.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
+    "cve": "CVE-2026-158770",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codepeople Appointment Hour Booking appointment-hour-booking allows Stored XSS.This issue affects Appointment Hour Booking: from n/a before 1.6.19. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 7.10 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-71196",
-    "descripcion": "In OpenStack Glance before 32.0.1, the web-download image import method does not restrict destination hosts by default. The import_filtering_opts configuration ships with empty allowed_hosts and disallowed_hosts lists, permitting any authenticated user to make Glance fetch arbitrary internal URLs, including the cloud metadata service (169.254.169.254). Because the fetched content is stored as image data, the attacker can download it, turning a blind SSRF into a full-read SSRF. Deployments with the web-download import method enabled and default filtering configuration are affected. 26/12/2026 26/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.30 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+    "cve": "CVE-2026-158771",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Shahin Kalantar Black Widgets For Elementor black-widgets allows Stored XSS.This issue affects Black Widgets For Elementor: from n/a before 2.0.1. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-100226",
-    "descripcion": "In Input Leap (aka input-leap) through 3.0.3 on Windows, local users can execute commands as NT AUTHORITY\\SYSTEM because IPC on 127.0.0.1:24801 has no access control beyond the client type that the client includes in a kIpcMsgHello handshake. This affects configurations where input-leapd is running as a service. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 7.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) HIGH"
+    "cve": "CVE-2026-159401",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Shahin Kalantar Black Widgets For Elementor black-widgets allows Stored XSS.This issue affects Black Widgets For Elementor: from n/a before 2.0.1. 26/12/2026 26/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
   }
 ]
