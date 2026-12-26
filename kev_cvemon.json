@@ -11,6 +11,11 @@
   },
   {
     "fecha": "2026-12-26",
+    "cve": "CVE-2026-157304",
+    "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains an information disclosure vulnerability that leaks a memory-address-derived value in the POP3 service greeting. Remote unauthenticated attackers can connect to the POP3 service and read this value to weaken ASLR ..."
+  },
+  {
+    "fecha": "2026-12-26",
     "cve": "CVE-2026-157295",
     "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a client IP address spoofing vulnerability in WebMail, WebAdmin and WebMail Proxy because trustXForwardedHeader is enabled by default. Unauthenticated remote attackers can send forged X-Forwarded-For headers to bypass per-IP ..."
   },
@@ -21,8 +26,8 @@
   },
   {
     "fecha": "2026-12-26",
-    "cve": "CVE-2026-157304",
-    "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains an information disclosure vulnerability that leaks a memory-address-derived value in the POP3 service greeting. Remote unauthenticated attackers can connect to the POP3 service and read this value to weaken ASLR ..."
+    "cve": "CVE-2026-126983",
+    "descripcion": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when ..."
   },
   {
     "fecha": "2026-12-26",
@@ -33,11 +38,6 @@
     "fecha": "2026-12-26",
     "cve": "CVE-2026-157312",
     "descripcion": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to ..."
-  },
-  {
-    "fecha": "2026-12-26",
-    "cve": "CVE-2026-125615",
-    "descripcion": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed."
   },
   {
     "fecha": "2026-12-26",
