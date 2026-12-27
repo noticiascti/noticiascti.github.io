@@ -1,31 +1,6 @@
 [
   {
     "fecha": "2026-12-27",
-    "cve": "CVE-2026-157298",
-    "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a weak pseudo-random number generator vulnerability that exposes generator output used for security tokens to unauthenticated clients. Remote unauthenticated attackers can observe the exposed output to predict future password ..."
-  },
-  {
-    "fecha": "2026-12-27",
-    "cve": "CVE-2026-157299",
-    "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains a reflected cross-site scripting vulnerability in WebAdmin that restores deep-link parameters without encoding. Unauthenticated attackers can craft a WebAdmin link that executes script after administrator login, ..."
-  },
-  {
-    "fecha": "2026-12-27",
-    "cve": "CVE-2026-157304",
-    "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains an information disclosure vulnerability that leaks a memory-address-derived value in the POP3 service greeting. Remote unauthenticated attackers can connect to the POP3 service and read this value to weaken ASLR ..."
-  },
-  {
-    "fecha": "2026-12-27",
-    "cve": "CVE-2026-157305",
-    "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a log injection vulnerability in WebMail, SMTP and WebMail Proxy login and password recovery handling. Unauthenticated attackers can submit usernames containing line breaks to forge server log entries that mislead ..."
-  },
-  {
-    "fecha": "2026-12-27",
-    "cve": "CVE-2026-157295",
-    "descripcion": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a client IP address spoofing vulnerability in WebMail, WebAdmin and WebMail Proxy because trustXForwardedHeader is enabled by default. Unauthenticated remote attackers can send forged X-Forwarded-For headers to bypass per-IP ..."
-  },
-  {
-    "fecha": "2026-12-27",
     "cve": "CVE-2026-111497",
     "descripcion": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, ..."
   },
@@ -36,8 +11,33 @@
   },
   {
     "fecha": "2026-12-27",
+    "cve": "CVE-2026-150062",
+    "descripcion": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system."
+  },
+  {
+    "fecha": "2026-12-27",
     "cve": "CVE-2026-150061",
     "descripcion": "Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the ..."
+  },
+  {
+    "fecha": "2026-12-27",
+    "cve": "CVE-2026-158774",
+    "descripcion": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains a missing authentication vulnerability in the /start_telnet endpoint that allows unauthenticated attackers to enable telnet by removing the iptables rule blocking TCP port 23. Attackers who can reach the web interface can ..."
+  },
+  {
+    "fecha": "2026-12-27",
+    "cve": "CVE-2026-158716",
+    "descripcion": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains an OS command injection vulnerability in /cgi-bin/webupg where the cmd parameter is passed to popen(). Unauthenticated attackers can send a POST with name=shell, key=twmode, and a forged Referer header to execute arbitrary ..."
+  },
+  {
+    "fecha": "2026-12-27",
+    "cve": "CVE-2026-131524",
+    "descripcion": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This ..."
+  },
+  {
+    "fecha": "2026-12-27",
+    "cve": "CVE-2026-141846",
+    "descripcion": "Use after free in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)"
   },
   {
     "fecha": "2026-12-27",
