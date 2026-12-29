@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-161494",
+    "descripcion": "The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki. It is not bundled with XWiki Standard by default and must be installed manually; only instances where token authentication is enabled are affected. An access token is not properly bound to the user it was created for. A user with an account who can create a token can use this to be authenticated as superadmin, and then execute arbitrary code on the server. The vulnerability has been patched in OpenID Connect 2.26.0. There is no known workaround other than upgrading. 29/12/2026 29/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 7.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-161496",
+    "descripcion": "The XWiki Blog Application allows creating and managing blogs in XWiki. It is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. The page Blog.BlogPostsMigration displays the references of blog posts without proper escaping. A user with edit right can create a blog post whose page name contains code, which is executed with the rights of the author of Blog.BlogPostsMigration, generally an administrator, when an administrator views that page. This allows executing arbitrary code on the server. The vulnerability has been patched in Blog Application 9.15.10. The patch from commit 54db62616d1c2faf6d3f0261b3338afe53de66f8 can also be applied manually to the page Blog.BlogPostsMigration. 29/12/2026 29/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.60 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-160358",
+    "descripcion": "Joomla Extension - phoca.cz - Open redirect in the wishlist watchdog task in Phoca Cart extension 4.0.12-4.0.13, 5.0.1-5.2.4, 6.0.0-6.2.2 - The setwatchdog task of the wishlist controller redirected to the decoded return request value without validating that it is an internal URL. Attackers can use crafted links to redirect visitors to arbitrary external sites. The issue is fixed in version 6.2.3. 29/12/2026 29/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 5.10 Gravedad 4.0 txt MEDIUM Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-161138",
+    "descripcion": "HTTPX2 accepts the charset declared in a response when decoding it as text. In versions before 2.18.4, an untrusted server can declare charset=punycode and select a decoder whose CPU cost grows quadratically with the input size. Response.text, iter_text() and aiter_text() are affected unless the application explicitly sets response.encoding. A 1 MiB response body that occupied about 1 KiB on the wire took 11.5 seconds of CPU time to decode. Decoding runs synchronously, so a response can occupy a worker for seconds or block unrelated tasks on the same async event loop. Network read timeouts do not bound this work. Version 2.18.4 falls back to default_encoding when a server declares punycode or idna. Applications on earlier versions can set response.encoding to a trusted text encoding before reading the response as text. 29/12/2026 29/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H Gravedad 3.1 (CVSS 3.1 Base Score) 5.90 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-161483",
+    "descripcion": "XWiki Platform is a generic wiki platform. A vulnerability allows an attacker with edit right to perform a remote code execution through CKEditor.ContentSheet: script macros that the attacker adds to a page are executed with the rights of the user who opens that page with this sheet, instead of being refused because their author doesn't have script right. The attack requires a user with privileges, such as an administrator, to access a crafted URL, but the request can be made through an image link, for example in a comment. The root cause is in WysiwygEditorScriptService#toAnnotatedXHTML and exists since XWiki 2.6-rc-1. The attack vector through CKEditor.ContentSheet is more recent, but the attack can also be performed by directly loading the WYSIWYG editor in different ways. The vulnerability has been patched in XWiki 16.10.18, 17.10.10, 18.4.2 and 18.5.0-rc-1. There is no known workaround for this vulnerability besides upgrading. 29/12/2026 29/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.60 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-159929",
+    "descripcion": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cozmoslabs Profile Builder profile-builder allows Stored XSS.This issue affects Profile Builder: from n/a before 4.1.1. 29/12/2026 29/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L Gravedad 3.1 (CVSS 3.1 Base Score) 6.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-159930",
+    "descripcion": "Missing Authorization vulnerability in Cozmoslabs Profile Builder profile-builder allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Profile Builder: from n/a before 4.1.1. 29/12/2026 29/12/2026 Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-161067",
+    "descripcion": "HTTPX2 before 2.17.0 passed the full request URL to Python's http.cookiejar. An attacker-controlled or compromised HTTP server can make Client or AsyncClient allocate excessive memory or spend several seconds of CPU time processing cookies. Applications can suffer event loop stalls, worker starvation, or process termination from memory exhaustion. For every cookie without a Path attribute, the jar stored a separate copy of the request directory, so a response with many Set-Cookie headers on a long request path retained memory proportional to the number of cookies multiplied by the directory length. This variant requires redirect following or an attacker-supplied request URL. The jar also escaped the request path once for every stored cookie path when building a Cookie header. A response that stores cookies at many distinct paths and returns a long Location header triggers this cost even when redirects are not followed, so default clients are affected. Network timeouts do not bound this synchronous work. Version 2.17.0 bounds the request path exposed to the cookie jar. 29/12/2026 29/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 6.60 Gravedad 4.0 txt MEDIUM Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-159708",
+    "descripcion": "Joomla Extension - vcmb.fr - Access restrictions bypass through helper controllers in ContentBuilder NG extension 6.1.10-6.1.22.5 - The helper controllers of the site accepted a view name from the request and rendered the list and statistics views without the permission checks of their own controllers. Unauthenticated users can read the records of views that are closed to them. The issue is fixed in version 6.1.23. 29/12/2026 29/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Gravedad 4.0 8.70 Gravedad 4.0 txt HIGH Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cve": "CVE-2026-134930",
+    "descripcion": "Null pointer dereference vulnerability in the Brotli-compressed HTTP response handling of the QNetworkAccessManager 29/12/2026 29/12/2026 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:L/U:Green Gravedad 4.0 2.30 Gravedad 4.0 txt LOW Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) Pendiente de análisis"
+  }
+]
