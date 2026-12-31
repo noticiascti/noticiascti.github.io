@@ -1,6 +1,11 @@
 [
   {
     "fecha": "2026-12-31",
+    "cve": "CVE-2026-157840",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends ..."
+  },
+  {
+    "fecha": "2026-12-31",
     "cve": "CVE-2026-114015",
     "descripcion": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS ..."
   },
@@ -16,33 +21,28 @@
   },
   {
     "fecha": "2026-12-31",
-    "cve": "CVE-2026-157840",
-    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends ..."
+    "cve": "CVE-2026-157741",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the skb head the frame size of the XSk buffer, with the skb shared info at its end. Only multi-buffer pools reserve ..."
   },
   {
     "fecha": "2026-12-31",
-    "cve": "CVE-2026-123903",
-    "descripcion": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed ..."
+    "cve": "CVE-2026-81735",
+    "descripcion": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was ..."
   },
   {
     "fecha": "2026-12-31",
-    "cve": "CVE-2025-10585",
-    "descripcion": "Type confusion in V8 in Google Chrome prior to 140.0.7339.185 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)"
-  },
-  {
-    "fecha": "2026-12-31",
-    "cve": "CVE-2025-55182",
-    "descripcion": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code ..."
-  },
-  {
-    "fecha": "2026-12-31",
-    "cve": "CVE-2026-142383",
-    "descripcion": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the ..."
+    "cve": "CVE-2026-152654",
+    "descripcion": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can ..."
   },
   {
     "fecha": "2026-12-31",
     "cve": "CVE-2026-139968",
     "descripcion": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+  },
+  {
+    "fecha": "2026-12-31",
+    "cve": "CVE-2026-126983",
+    "descripcion": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when ..."
   },
   {
     "fecha": "2026-12-31",
