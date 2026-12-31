@@ -16,6 +16,11 @@
   },
   {
     "fecha": "2026-12-31",
+    "cve": "CVE-2026-157840",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends ..."
+  },
+  {
+    "fecha": "2026-12-31",
     "cve": "CVE-2026-123903",
     "descripcion": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed ..."
   },
@@ -23,11 +28,6 @@
     "fecha": "2026-12-31",
     "cve": "CVE-2025-10585",
     "descripcion": "Type confusion in V8 in Google Chrome prior to 140.0.7339.185 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)"
-  },
-  {
-    "fecha": "2026-12-31",
-    "cve": "CVE-2026-52910",
-    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while ..."
   },
   {
     "fecha": "2026-12-31",
