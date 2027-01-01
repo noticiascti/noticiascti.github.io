@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2027-01-01",
-    "cve": "CVE-2026-157840",
-    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends ..."
-  },
-  {
-    "fecha": "2027-01-01",
     "cve": "CVE-2026-157741",
     "descripcion": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the skb head the frame size of the XSk buffer, with the skb shared info at its end. Only multi-buffer pools reserve ..."
   },
@@ -36,17 +31,22 @@
   },
   {
     "fecha": "2027-01-01",
+    "cve": "CVE-2026-157840",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends ..."
+  },
+  {
+    "fecha": "2027-01-01",
     "cve": "CVE-2026-149566",
     "descripcion": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware ..."
   },
   {
     "fecha": "2027-01-01",
-    "cve": "CVE-2026-19490",
-    "descripcion": "Vulnerability in NetScaler ADC and NetScaler Gateway. This issue affects ADC: from 14.1 through 73.32 and from 13.1 through 63.21; Gateway: from 14.1 through 73.32 and from 13.1 through 63.21."
+    "cve": "CVE-2026-81735",
+    "descripcion": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was ..."
   },
   {
     "fecha": "2027-01-01",
-    "cve": "CVE-2026-81735",
-    "descripcion": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was ..."
+    "cve": "CVE-2026-19490",
+    "descripcion": "Vulnerability in NetScaler ADC and NetScaler Gateway. This issue affects ADC: from 14.1 through 73.32 and from 13.1 through 63.21; Gateway: from 14.1 through 73.32 and from 13.1 through 63.21."
   }
 ]
