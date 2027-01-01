@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163765",
+    "descripcion": "TickerQ.Dashboard before 8.6.1, 9.6.1, 10.6.1 and 11.6.1 contains a race condition in TickerQNotificationHub.OnConnectedAsync() that lets unauthenticated attackers receive dashboard broadcasts before authentication completes. Attackers can open connections to the notification hub to capture Clients.All broadcasts, including UpdateHostExceptionNotification with full scheduler exception text, ticker ids, and host status. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N Gravedad 4.0 6.30 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 3.70 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) LOW"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163760",
+    "descripcion": "Terminus before 0.91.0 contains a missing authentication vulnerability in the screen preview middleware that allows unauthenticated attackers to view rendered screens streamed as server-sent events. Attackers can request paths like /x/preview/ to bypass the Authenticator prefix check and enumerate sequential screen ids to view screen content. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N Gravedad 4.0 6.90 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163761",
+    "descripcion": "TutorLoom before 1.0.8 contains a missing authorization vulnerability in TeacherDashboardView.get() that allows any authenticated user to read batch analytics of other organizations. Attackers can iterate sequential organization and batch ids against the batch analytics endpoint to read average assignment scores, at-risk student counts, and top drop-off lesson ids. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N Gravedad 4.0 5.30 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 4.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163762",
+    "descripcion": "RDoc 8.0.0 before 8.2.0 contains an origin validation error in RDoc::Server#handle_client that allows remote attackers to read served documentation by ignoring Host headers. Attackers can lure a developer running rdoc --server to a malicious page and use DNS rebinding or script-tag loading of /js/search_data.js to read method source, names, paths and comments. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N Gravedad 4.0 6.00 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163763",
+    "descripcion": "LibreSign 12.2.0 through 12.5.0, 13.0.0 before 13.4.10, 14.0.0 before 14.2.10, and 15.0.0 before 15.0.13 contains a server-side request forgery vulnerability in CrlRevocationChecker::downloadCrlContent() that fetches certificate CRL URLs with file_get_contents(), bypassing Nextcloud local address protections. Unauthenticated attackers can upload a PDF signed with a crafted certificate to the POST /api/v1/file/validate/ endpoint, when external CRL validation is enabled, to map internal services, trigger GET-based actions, and tie up server processes. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N Gravedad 4.0 6.90 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 5.80 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163764",
+    "descripcion": "YoutubeExplode before 6.6.5 contains a regular expression denial of service vulnerability in PlaylistId.TryNormalize() that allows attackers to exhaust CPU through crafted playlist input. Attackers can submit a few kilobytes of repeated youtube./embed/ sequences, matched by lazy-wildcard patterns without a timeout, to stall a CPU core for seconds per call. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L Gravedad 4.0 6.90 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 5.30 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163755",
+    "descripcion": "php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain() that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers controlling a host ending in a hyphen plus the victim domain can induce CookiePlugin requests to obtain session cookies for the victim domain. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N Gravedad 4.0 8.20 Gravedad 4.0 txt HIGH Gravedad 3.1 (CVSS 3.1 Base Score) 5.90 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163756",
+    "descripcion": "dsh-rewind-plugin before 0.30.1 contains an improper link resolution vulnerability in parent_still_matches() that allows restores to write recorded file content outside the workspace. Attackers controlling session writes via prompt injection can replace a workspace folder with a symlink to the home directory, recreating files like ~/.ssh/authorized_keys on rewind. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N Gravedad 4.0 5.60 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 4.70 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163757",
+    "descripcion": "Kensaku before 1.0.21 contains an incorrect authorization vulnerability in handle_rest_search() that allows agents to search outside their configured agent_scoped_roots folder limits. Clients holding the loopback API token can send GET /search queries with in: scope qualifiers that skip path_allowed() checks, exposing indexed files outside restricted roots. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N Gravedad 4.0 6.80 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 5.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-163758",
+    "descripcion": "Kensaku before 1.0.21 contains an improper link resolution vulnerability in agent_read_allowed() that allows MCP clients to read credential files via symbolic links. Attackers can request an indexed symlink with a harmless name like notes.txt that points to a private SSH key, bypassing the filename-only denylist and exposing the key's contents. 01/01/2027 01/01/2027 Vector CVSS:4.0 CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X Vector CVSS:3.1 CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N Gravedad 4.0 6.80 Gravedad 4.0 txt MEDIUM Gravedad 3.1 (CVSS 3.1 Base Score) 5.50 Gravedad 3.1 Txt Gravedad 3.1 (CVSS 3.1 Base Score) MEDIUM"
+  }
+]

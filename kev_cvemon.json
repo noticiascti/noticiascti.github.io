@@ -16,18 +16,18 @@
   },
   {
     "fecha": "2027-01-01",
-    "cve": "CVE-2026-6791",
-    "descripcion": "When expanding paths that begin with a tilde (~) followed by a username, the internal parse_tilde function extracts the username to determine the user's home directory. The implementation allocates memory for this username directly on the stack using the strndupa macro. Because ..."
+    "cve": "CVE-2026-149566",
+    "descripcion": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware ..."
   },
   {
     "fecha": "2027-01-01",
-    "cve": "CVE-2026-8674",
-    "descripcion": "Initializing the DNS stub resolver from an /etc/resolv.conf file, or a LOCALDOMAIN environment variable, whose search list contains a domain of roughly 200 characters or more in the GNU C Library version 2.26 to 2.44 results in an assertion failure which aborts the process. The ..."
+    "cve": "CVE-2025-71507",
+    "descripcion": "Nginx Proxy Manager before 2.15.0 contains an information exposure vulnerability that writes DNS provider credentials to logs when setupCertbotPlugins() passes credential-embedding shell commands to utils.exec(). Attackers with read access to container output, log files, or log ..."
   },
   {
     "fecha": "2027-01-01",
-    "cve": "CVE-2026-6368",
-    "descripcion": "Calling wordexp with WRDE_APPEND in the GNU C Library version 2.0 to version 2.43 can cause the interface to return invalid memory in the we_wordv member, which on subsequent calls to wordfree may abort the process."
+    "cve": "CVE-2026-157642",
+    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension ..."
   },
   {
     "fecha": "2027-01-01",
@@ -36,17 +36,17 @@
   },
   {
     "fecha": "2027-01-01",
-    "cve": "CVE-2026-139281",
-    "descripcion": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 ..."
-  },
-  {
-    "fecha": "2027-01-01",
-    "cve": "CVE-2026-113917",
-    "descripcion": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+    "cve": "CVE-2026-161211",
+    "descripcion": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The ..."
   },
   {
     "fecha": "2027-01-01",
     "cve": "CVE-2026-112445",
     "descripcion": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+  },
+  {
+    "fecha": "2027-01-01",
+    "cve": "CVE-2026-113917",
+    "descripcion": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
   }
 ]
